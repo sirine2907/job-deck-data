@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T10:11:26Z",
-  "count": 33,
+  "generatedAt": "2026-12-10T10:16:30Z",
+  "count": 27,
   "jobs": [
     {
       "id": "arbeitnow:junior-business-developer-entry-position-100-zurich-59737",
@@ -54,81 +54,6 @@
       "sourceName": "Arbeitnow",
       "url": "https://www.arbeitnow.ch/jobs/companies/me-group-switzerland/junior-business-developer-entry-position-100-zurich-59737",
       "postedAt": "2026-12-10T09:00:53Z"
-    },
-    {
-      "id": "arbeitnow:remote-senior-finance-engineer-412038",
-      "title": "Senior Finance Engineer",
-      "company": "Camunda",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Full Time",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: SQL, Python"
-          },
-          {
-            "icon": "briefcase",
-            "text": "4+ years of experience"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : SQL, Python"
-          },
-          {
-            "icon": "briefcase",
-            "text": "4 ans d’expérience ou plus"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: SQL, Python"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 4+"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Finance"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-finance-engineer-412038",
-      "postedAt": "2026-12-10T06:40:15Z"
     },
     {
       "id": "jobicy:168264",
@@ -284,50 +209,6 @@
       "sourceName": "Jobicy",
       "url": "https://jobicy.com/jobs/160701-staff-backend-software-engineer",
       "postedAt": "2026-12-10T03:13:13Z"
-    },
-    {
-      "id": "jobicy:160213",
-      "title": "Strategy & Ops Lead, Applied AI",
-      "company": "Clipboard",
-      "location": "Remote (Canada, Europe)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Full-Time",
-      "level": "senior",
-      "salary": {
-        "min": 120000,
-        "max": 140000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "summary": {
-        "en": [
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Product & Operations"
-      ],
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/160213-strategy-ops-lead-applied-ai",
-      "postedAt": "2026-12-10T03:11:52Z"
     },
     {
       "id": "keejob:250387",
@@ -790,70 +671,6 @@
       "postedAt": "2026-12-09T15:31:26Z"
     },
     {
-      "id": "arbeitnow:customer-success-manager-ai-deployments-berlin-122401",
-      "title": "Customer Success Manager (AI Deployments)",
-      "company": "Logistica OS",
-      "location": "Remote (Berlin)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "briefcase",
-            "text": "3+ years of experience"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English, German"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "briefcase",
-            "text": "3 ans d’expérience ou plus"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais, allemand"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 3+"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية، الألمانية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Remote",
-        "Customer Service"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/logistica-os/customer-success-manager-ai-deployments-berlin-122401",
-      "postedAt": "2026-12-09T15:01:02Z"
-    },
-    {
       "id": "arbeitnow:remote-software-test-engineer-bern-497135",
       "title": "Software Test Engineer",
       "company": "SwissPeak Partners GmbH",
@@ -968,58 +785,6 @@
       "sourceName": "Arbeitnow",
       "url": "https://www.arbeitnow.com/jobs/companies/raya-diagnostics-gmbh/senior-it-systems-engineer-microsoft-365-endpoint-security-automation-berlin-264361",
       "postedAt": "2026-12-09T10:31:30Z"
-    },
-    {
-      "id": "arbeitnow:seo-geo-manager-i-ai-search-ki-sichtbarkeit-100-remote-hamburg-391236",
-      "title": "SEO & GEO Manager (m/w/d) I AI Search & KI-Sichtbarkeit - 100 % remote",
-      "company": "Leadeffect GmbH",
-      "location": "Remote (Hamburg)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Unbefristeter arbeitsvertrag, teamleitung",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "translate",
-            "text": "Languages: German"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "translate",
-            "text": "Langues : allemand"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "translate",
-            "text": "اللغات: الألمانية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Remote",
-        "Online Marketing"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/leadeffect-gmbh/seo-geo-manager-i-ai-search-ki-sichtbarkeit-100-remote-hamburg-391236",
-      "postedAt": "2026-12-09T10:01:25Z"
     },
     {
       "id": "arbeitnow:full-stack-entwicklerin-berlin-105224",
@@ -1401,58 +1166,6 @@
       "postedAt": "2026-12-09T09:40:08Z"
     },
     {
-      "id": "arbeitnow:freelance-seo-geo-manager-ai-search-ki-sichtbarkeit-hamburg-284064",
-      "title": "Freelance SEO & GEO Manager (m/w/d) - AI Search & KI-Sichtbarkeit",
-      "company": "Leadeffect GmbH",
-      "location": "Remote (Hamburg)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Freiberufler / selbstständiger, freelance, teamleitung",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "translate",
-            "text": "Languages: English, German"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "translate",
-            "text": "Langues : anglais, allemand"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية، الألمانية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Remote",
-        "Online Marketing"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/leadeffect-gmbh/freelance-seo-geo-manager-ai-search-ki-sichtbarkeit-hamburg-284064",
-      "postedAt": "2026-12-09T09:01:09Z"
-    },
-    {
       "id": "arbeitnow:senior-it-architect-insurance-berlin-128532",
       "title": "(Senior) IT-Architect Insurance (m/w/d)",
       "company": "AAA Auctor Actor Advisor GmbH",
@@ -1582,58 +1295,6 @@
       "sourceName": "Arbeitnow",
       "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-solutions-architect-nl-322627",
       "postedAt": "2026-12-08T21:55:19Z"
-    },
-    {
-      "id": "arbeitnow:ai-operations-monitor-digital-operations-incident-response-zurich-389442",
-      "title": "AI Operations Monitor – Digital Operations & Incident Response",
-      "company": "Lightly AG",
-      "location": "Remote (Zürich)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Freelancer / independent contractor, freelance, professional / experienced",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Remote",
-        "Applications Administration"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/lightly-ag/ai-operations-monitor-digital-operations-incident-response-zurich-389442",
-      "postedAt": "2026-12-08T11:01:02Z"
     },
     {
       "id": "keejob:250829",
