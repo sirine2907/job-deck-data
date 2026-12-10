@@ -9,3 +9,6 @@ are not copied. To apply, always use the original offer.
 
 Sources: Keejob, Jobicy, Remote OK, Arbeitnow, and France Travail / Adzuna
 when available.
+
+The same files are served at https://sirine2907.github.io/job-deck-data/
+(GitHub Pages), with the app's [privacy policy](https://sirine2907.github.io/job-deck-data/privacy.html).
