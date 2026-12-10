@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T09:22:23Z",
+  "generatedAt": "2026-12-10T09:35:33Z",
   "count": 33,
   "jobs": [
     {
@@ -969,10 +969,6 @@
             "text": "Stack: Azure, Terraform"
           },
           {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
             "icon": "location",
             "text": "Fully remote"
           }
@@ -983,10 +979,6 @@
             "text": "Stack : Azure, Terraform"
           },
           {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
             "icon": "location",
             "text": "100 % télétravail"
           }
@@ -995,10 +987,6 @@
           {
             "icon": "code",
             "text": "التقنيات: Azure, Terraform"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
           },
           {
             "icon": "location",
@@ -1030,7 +1018,7 @@
         "en": [
           {
             "icon": "translate",
-            "text": "Languages: English, German"
+            "text": "Languages: German"
           },
           {
             "icon": "location",
@@ -1040,7 +1028,7 @@
         "fr": [
           {
             "icon": "translate",
-            "text": "Langues : anglais, allemand"
+            "text": "Langues : allemand"
           },
           {
             "icon": "location",
@@ -1050,7 +1038,7 @@
         "ar": [
           {
             "icon": "translate",
-            "text": "اللغات: الإنجليزية، الألمانية"
+            "text": "اللغات: الألمانية"
           },
           {
             "icon": "location",
@@ -1089,6 +1077,10 @@
             "text": "Also: React Native, Node.js, Python"
           },
           {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
             "icon": "location",
             "text": "Fully remote"
           }
@@ -1103,6 +1095,10 @@
             "text": "Aussi : React Native, Node.js, Python"
           },
           {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
             "icon": "location",
             "text": "100 % télétravail"
           }
@@ -1115,6 +1111,10 @@
           {
             "icon": "stack",
             "text": "أيضا: React Native, Node.js, Python"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
           },
           {
             "icon": "location",
@@ -1275,6 +1275,10 @@
             "text": "Stack: TypeScript, React"
           },
           {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
             "icon": "location",
             "text": "Fully remote"
           }
@@ -1285,6 +1289,10 @@
             "text": "Stack : TypeScript, React"
           },
           {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
             "icon": "location",
             "text": "100 % télétravail"
           }
@@ -1293,6 +1301,10 @@
           {
             "icon": "code",
             "text": "التقنيات: TypeScript, React"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
           },
           {
             "icon": "location",
@@ -1381,10 +1393,6 @@
             "text": "Also: PostgreSQL"
           },
           {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
             "icon": "location",
             "text": "Fully remote"
           }
@@ -1399,10 +1407,6 @@
             "text": "Aussi : PostgreSQL"
           },
           {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
             "icon": "location",
             "text": "100 % télétravail"
           }
@@ -1415,10 +1419,6 @@
           {
             "icon": "stack",
             "text": "أيضا: PostgreSQL"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
           },
           {
             "icon": "location",
@@ -1500,29 +1500,17 @@
       "summary": {
         "en": [
           {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
             "icon": "location",
             "text": "Fully remote"
           }
         ],
         "fr": [
           {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
             "icon": "location",
             "text": "100 % télétravail"
           }
         ],
         "ar": [
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          },
           {
             "icon": "location",
             "text": "عن بعد بالكامل"
@@ -1539,70 +1527,6 @@
       "sourceName": "Arbeitnow",
       "url": "https://www.arbeitnow.com/jobs/companies/aaa-auctor-actor-advisor-gmbh/senior-it-architect-insurance-berlin-128532",
       "postedAt": "2026-12-09T09:01:08Z"
-    },
-    {
-      "id": "arbeitnow:remote-senior-data-scientist-research-eu-uk-berlin-14591",
-      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
-      "company": "Makersite GmbH",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Experienced, fulltime permanent",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Python, PyTorch"
-          },
-          {
-            "icon": "briefcase",
-            "text": "7+ years of experience"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Python, PyTorch"
-          },
-          {
-            "icon": "briefcase",
-            "text": "7 ans d’expérience ou plus"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Python, PyTorch"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 7+"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Technology",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-14591",
-      "postedAt": "2026-12-09T03:31:26Z"
     },
     {
       "id": "arbeitnow:remote-staff-solutions-architect-ai-subject-matter-expert-279399",
@@ -1705,6 +1629,58 @@
       "sourceName": "Arbeitnow",
       "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-solutions-architect-nl-322627",
       "postedAt": "2026-12-08T21:55:19Z"
+    },
+    {
+      "id": "arbeitnow:ai-operations-monitor-digital-operations-incident-response-zurich-389442",
+      "title": "AI Operations Monitor – Digital Operations & Incident Response",
+      "company": "Lightly AG",
+      "location": "Remote (Zürich)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Freelancer / independent contractor, freelance, professional / experienced",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Applications Administration"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/lightly-ag/ai-operations-monitor-digital-operations-incident-response-zurich-389442",
+      "postedAt": "2026-12-08T11:01:02Z"
     },
     {
       "id": "keejob:250829",
