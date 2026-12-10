@@ -1,8 +1,60 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T09:35:33Z",
+  "generatedAt": "2026-12-10T10:11:26Z",
   "count": 33,
   "jobs": [
+    {
+      "id": "arbeitnow:junior-business-developer-entry-position-100-zurich-59737",
+      "title": "Junior Business Developer (Entry Position) – m/w/d, 100 %",
+      "company": "Me Group Switzerland",
+      "location": "Remote (Zürich)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Unbefristeter arbeitsvertrag, berufseinstieg",
+      "level": "junior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "translate",
+            "text": "Languages: German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "translate",
+            "text": "Langues : allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "translate",
+            "text": "اللغات: الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Business Development"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/me-group-switzerland/junior-business-developer-entry-position-100-zurich-59737",
+      "postedAt": "2026-12-10T09:00:53Z"
+    },
     {
       "id": "arbeitnow:remote-senior-finance-engineer-412038",
       "title": "Senior Finance Engineer",
@@ -446,10 +498,6 @@
             "text": "Stack: Kubernetes"
           },
           {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
             "icon": "location",
             "text": "Fully remote"
           }
@@ -460,10 +508,6 @@
             "text": "Stack : Kubernetes"
           },
           {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
             "icon": "location",
             "text": "100 % télétravail"
           }
@@ -472,10 +516,6 @@
           {
             "icon": "code",
             "text": "التقنيات: Kubernetes"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
           },
           {
             "icon": "location",
@@ -574,10 +614,6 @@
             "text": "Stack: Kubernetes, Go, Python"
           },
           {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
             "icon": "location",
             "text": "Fully remote"
           }
@@ -588,10 +624,6 @@
             "text": "Stack : Kubernetes, Go, Python"
           },
           {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
             "icon": "location",
             "text": "100 % télétravail"
           }
@@ -600,10 +632,6 @@
           {
             "icon": "code",
             "text": "التقنيات: Kubernetes, Go, Python"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
           },
           {
             "icon": "location",
@@ -642,10 +670,6 @@
             "text": "Also: Go"
           },
           {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
             "icon": "location",
             "text": "Fully remote"
           }
@@ -660,10 +684,6 @@
             "text": "Aussi : Go"
           },
           {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
             "icon": "location",
             "text": "100 % télétravail"
           }
@@ -676,10 +696,6 @@
           {
             "icon": "stack",
             "text": "أيضا: Go"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
           },
           {
             "icon": "location",
@@ -900,57 +916,6 @@
       "sourceName": "Arbeitnow",
       "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-497135",
       "postedAt": "2026-12-09T12:51:43Z"
-    },
-    {
-      "id": "arbeitnow:remote-security-operations-manager-111924",
-      "title": "Security Operations Manager",
-      "company": "Joko",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Full Time",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "briefcase",
-            "text": "4+ years of experience"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "briefcase",
-            "text": "4 ans d’expérience ou plus"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 4+"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Data & Operations"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/joko/remote-security-operations-manager-111924",
-      "postedAt": "2026-12-09T12:40:12Z"
     },
     {
       "id": "arbeitnow:senior-it-systems-engineer-microsoft-365-endpoint-security-automation-berlin-264361",
@@ -1545,10 +1510,6 @@
             "text": "Stack: Kubernetes"
           },
           {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
             "icon": "location",
             "text": "Fully remote"
           }
@@ -1559,10 +1520,6 @@
             "text": "Stack : Kubernetes"
           },
           {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
             "icon": "location",
             "text": "100 % télétravail"
           }
@@ -1571,10 +1528,6 @@
           {
             "icon": "code",
             "text": "التقنيات: Kubernetes"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
           },
           {
             "icon": "location",
