@@ -1,0 +1,2141 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T09:22:23Z",
+  "count": 33,
+  "jobs": [
+    {
+      "id": "arbeitnow:remote-senior-finance-engineer-412038",
+      "title": "Senior Finance Engineer",
+      "company": "Camunda",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full Time",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: SQL, Python"
+          },
+          {
+            "icon": "briefcase",
+            "text": "4+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : SQL, Python"
+          },
+          {
+            "icon": "briefcase",
+            "text": "4 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: SQL, Python"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 4+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Finance"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-finance-engineer-412038",
+      "postedAt": "2026-12-10T06:40:15Z"
+    },
+    {
+      "id": "jobicy:168264",
+      "title": "Customer Reliability Engineer - Infrastructure - Ireland",
+      "company": "Astronomer",
+      "location": "Remote (Europe)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full-Time",
+      "level": "mid",
+      "salary": {
+        "min": 80000,
+        "max": 85000,
+        "currency": "EUR",
+        "period": "year"
+      },
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Kubernetes, AWS, GCP"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: Azure, Python"
+          },
+          {
+            "icon": "briefcase",
+            "text": "3+ years of experience"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Kubernetes, AWS, GCP"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : Azure, Python"
+          },
+          {
+            "icon": "briefcase",
+            "text": "3 ans d’expérience ou plus"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Kubernetes, AWS, GCP"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: Azure, Python"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 3+"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/168264-customer-reliability-engineer-infrastructure-ireland",
+      "postedAt": "2026-12-10T04:53:53Z"
+    },
+    {
+      "id": "jobicy:160701",
+      "title": "Staff Backend Software Engineer",
+      "company": "Notabene",
+      "location": "Remote (EMEA)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full-Time",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Ruby on Rails, Node.js, Java"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: Kotlin, Rust, C#"
+          },
+          {
+            "icon": "briefcase",
+            "text": "8+ years of experience"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Ruby on Rails, Node.js, Java"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : Kotlin, Rust, C#"
+          },
+          {
+            "icon": "briefcase",
+            "text": "8 ans d’expérience ou plus"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Ruby on Rails, Node.js, Java"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: Kotlin, Rust, C#"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 8+"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/160701-staff-backend-software-engineer",
+      "postedAt": "2026-12-10T03:13:13Z"
+    },
+    {
+      "id": "jobicy:160213",
+      "title": "Strategy & Ops Lead, Applied AI",
+      "company": "Clipboard",
+      "location": "Remote (Canada, Europe)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full-Time",
+      "level": "senior",
+      "salary": {
+        "min": 120000,
+        "max": 140000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "summary": {
+        "en": [
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Product & Operations"
+      ],
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/160213-strategy-ops-lead-applied-ai",
+      "postedAt": "2026-12-10T03:11:52Z"
+    },
+    {
+      "id": "keejob:250387",
+      "title": "Designer UI/UX (H/F)",
+      "company": "ECG ASSURANCES",
+      "location": "Tunis, Tunisia",
+      "region": "tunisia",
+      "workMode": "onsite",
+      "contract": "CDI",
+      "level": "mid",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Figma"
+          },
+          {
+            "icon": "briefcase",
+            "text": "2+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: French"
+          },
+          {
+            "icon": "location",
+            "text": "On-site job"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Figma"
+          },
+          {
+            "icon": "briefcase",
+            "text": "2 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : français"
+          },
+          {
+            "icon": "location",
+            "text": "Poste sur site"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Figma"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 2+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الفرنسية"
+          },
+          {
+            "icon": "location",
+            "text": "العمل في المقر"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Informatique / Multimédia"
+      ],
+      "source": "keejob",
+      "sourceName": "Keejob",
+      "url": "https://www.keejob.com/offres-emploi/250387/designer-uiux-hf/",
+      "postedAt": "2026-12-09T23:00:00Z"
+    },
+    {
+      "id": "keejob:250318",
+      "title": "Ingénieur Support IT (Oil&Gas)",
+      "company": "PARTNER RECRUITMENT",
+      "location": "Tunis, Tunisia",
+      "region": "tunisia",
+      "workMode": "onsite",
+      "contract": "CDI",
+      "level": "mid",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: SQL"
+          },
+          {
+            "icon": "briefcase",
+            "text": "2+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, French"
+          },
+          {
+            "icon": "location",
+            "text": "On-site job"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : SQL"
+          },
+          {
+            "icon": "briefcase",
+            "text": "2 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, français"
+          },
+          {
+            "icon": "location",
+            "text": "Poste sur site"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: SQL"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 2+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الفرنسية"
+          },
+          {
+            "icon": "location",
+            "text": "العمل في المقر"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Chef De Projet Informatique",
+        "Consultant Spécialisé En Sécurité Des Réseaux Et Systèmes",
+        "Directeur Du Service Informatique (Dsi)"
+      ],
+      "source": "keejob",
+      "sourceName": "Keejob",
+      "url": "https://www.keejob.com/offres-emploi/250318/ing%C3%A9nieur-support-it-oilgas/",
+      "postedAt": "2026-12-09T23:00:00Z"
+    },
+    {
+      "id": "arbeitnow:remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-393729",
+      "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, fulltime permanent",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Kubernetes"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Kubernetes"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Kubernetes"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Customer Cluster Justice",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-393729",
+      "postedAt": "2026-12-09T21:51:35Z"
+    },
+    {
+      "id": "arbeitnow:remote-senior-gca-infrastructure-engineer-bonn-161969",
+      "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, freelance",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Kubernetes, Python, Terraform"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Kubernetes, Python, Terraform"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Kubernetes, Python, Terraform"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-161969",
+      "postedAt": "2026-12-09T21:51:35Z"
+    },
+    {
+      "id": "arbeitnow:remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-344524",
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, freelance",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Kubernetes, Go, Python"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Kubernetes, Go, Python"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Kubernetes, Go, Python"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-344524",
+      "postedAt": "2026-12-09T21:51:35Z"
+    },
+    {
+      "id": "arbeitnow:remote-senior-service-mesh-engineer-linkerd-multicluster-bonn-495602",
+      "title": "Senior Service Mesh Engineer – Linkerd & Multicluster (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, freelance",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Kubernetes, Node.js, Rust"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: Go"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Kubernetes, Node.js, Rust"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : Go"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Kubernetes, Node.js, Rust"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: Go"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-service-mesh-engineer-linkerd-multicluster-bonn-495602",
+      "postedAt": "2026-12-09T21:51:35Z"
+    },
+    {
+      "id": "arbeitnow:remote-data-engineering-manager-rotterdam-130261",
+      "title": "Data Engineering Manager",
+      "company": "All Your BI",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Mid, fulltime permanent",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Azure, SQL, Python"
+          },
+          {
+            "icon": "briefcase",
+            "text": "8+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Azure, SQL, Python"
+          },
+          {
+            "icon": "briefcase",
+            "text": "8 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Azure, SQL, Python"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 8+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Delivery",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/all-your-bi/remote-data-engineering-manager-rotterdam-130261",
+      "postedAt": "2026-12-09T15:31:26Z"
+    },
+    {
+      "id": "arbeitnow:customer-success-manager-ai-deployments-berlin-122401",
+      "title": "Customer Success Manager (AI Deployments)",
+      "company": "Logistica OS",
+      "location": "Remote (Berlin)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "briefcase",
+            "text": "3+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "briefcase",
+            "text": "3 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 3+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/logistica-os/customer-success-manager-ai-deployments-berlin-122401",
+      "postedAt": "2026-12-09T15:01:02Z"
+    },
+    {
+      "id": "arbeitnow:remote-software-test-engineer-bern-497135",
+      "title": "Software Test Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, fulltime permanent",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Azure"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Azure"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Azure"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Software Engineering",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-497135",
+      "postedAt": "2026-12-09T12:51:43Z"
+    },
+    {
+      "id": "arbeitnow:remote-security-operations-manager-111924",
+      "title": "Security Operations Manager",
+      "company": "Joko",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full Time",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "briefcase",
+            "text": "4+ years of experience"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "briefcase",
+            "text": "4 ans d’expérience ou plus"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 4+"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Data & Operations"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/joko/remote-security-operations-manager-111924",
+      "postedAt": "2026-12-09T12:40:12Z"
+    },
+    {
+      "id": "arbeitnow:senior-it-systems-engineer-microsoft-365-endpoint-security-automation-berlin-264361",
+      "title": "Senior IT Systems Engineer (m/w/d) – Microsoft 365, Endpoint Security & Automation",
+      "company": "Raya Diagnostics GmbH",
+      "location": "Remote (Berlin)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Azure, Terraform"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Azure, Terraform"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Azure, Terraform"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "System and Network Administration"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/raya-diagnostics-gmbh/senior-it-systems-engineer-microsoft-365-endpoint-security-automation-berlin-264361",
+      "postedAt": "2026-12-09T10:31:30Z"
+    },
+    {
+      "id": "arbeitnow:seo-geo-manager-i-ai-search-ki-sichtbarkeit-100-remote-hamburg-391236",
+      "title": "SEO & GEO Manager (m/w/d) I AI Search & KI-Sichtbarkeit - 100 % remote",
+      "company": "Leadeffect GmbH",
+      "location": "Remote (Hamburg)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Unbefristeter arbeitsvertrag, teamleitung",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Online Marketing"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/leadeffect-gmbh/seo-geo-manager-i-ai-search-ki-sichtbarkeit-100-remote-hamburg-391236",
+      "postedAt": "2026-12-09T10:01:25Z"
+    },
+    {
+      "id": "arbeitnow:full-stack-entwicklerin-berlin-105224",
+      "title": "Full-Stack Entwickler:in (m/w/d)",
+      "company": "KassenKompass GmbH",
+      "location": "Remote (Berlin)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Befristeter arbeitsvertrag, berufserfahren",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: TypeScript, JavaScript, React"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: React Native, Node.js, Python"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : TypeScript, JavaScript, React"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : React Native, Node.js, Python"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: TypeScript, JavaScript, React"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: React Native, Node.js, Python"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/kassenkompass-gmbh/full-stack-entwicklerin-berlin-105224",
+      "postedAt": "2026-12-09T10:01:25Z"
+    },
+    {
+      "id": "arbeitnow:remote-software-engineer-applied-ai-464399",
+      "title": "Software Engineer, Applied AI",
+      "company": "Circuithub",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full Time",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: TypeScript, React, Python"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: FastAPI, PostgreSQL, Terraform"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : TypeScript, React, Python"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : FastAPI, PostgreSQL, Terraform"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: TypeScript, React, Python"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: FastAPI, PostgreSQL, Terraform"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-applied-ai-464399",
+      "postedAt": "2026-12-09T09:40:08Z"
+    },
+    {
+      "id": "arbeitnow:remote-software-engineer-product-324943",
+      "title": "Software Engineer, Product",
+      "company": "Circuithub",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full Time",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: PostgreSQL"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : PostgreSQL"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: PostgreSQL"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-product-324943",
+      "postedAt": "2026-12-09T09:40:08Z"
+    },
+    {
+      "id": "arbeitnow:remote-software-engineer-front-end-design-153695",
+      "title": "Software Engineer, Front End & Design",
+      "company": "Circuithub",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full Time",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: TypeScript, React"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : TypeScript, React"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: TypeScript, React"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-front-end-design-153695",
+      "postedAt": "2026-12-09T09:40:08Z"
+    },
+    {
+      "id": "arbeitnow:remote-software-engineer-computer-vision-168372",
+      "title": "Software Engineer, Computer Vision",
+      "company": "Circuithub",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full Time",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Python, PyTorch, PostgreSQL"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Python, PyTorch, PostgreSQL"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Python, PyTorch, PostgreSQL"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-computer-vision-168372",
+      "postedAt": "2026-12-09T09:40:08Z"
+    },
+    {
+      "id": "arbeitnow:remote-software-engineer-robotics-387379",
+      "title": "Software Engineer, Robotics",
+      "company": "Circuithub",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full Time",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Python, Rust, PyTorch"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: PostgreSQL"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Python, Rust, PyTorch"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : PostgreSQL"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Python, Rust, PyTorch"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: PostgreSQL"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-robotics-387379",
+      "postedAt": "2026-12-09T09:40:08Z"
+    },
+    {
+      "id": "arbeitnow:freelance-seo-geo-manager-ai-search-ki-sichtbarkeit-hamburg-284064",
+      "title": "Freelance SEO & GEO Manager (m/w/d) - AI Search & KI-Sichtbarkeit",
+      "company": "Leadeffect GmbH",
+      "location": "Remote (Hamburg)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Freiberufler / selbstständiger, freelance, teamleitung",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Online Marketing"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/leadeffect-gmbh/freelance-seo-geo-manager-ai-search-ki-sichtbarkeit-hamburg-284064",
+      "postedAt": "2026-12-09T09:01:09Z"
+    },
+    {
+      "id": "arbeitnow:senior-it-architect-insurance-berlin-128532",
+      "title": "(Senior) IT-Architect Insurance (m/w/d)",
+      "company": "AAA Auctor Actor Advisor GmbH",
+      "location": "Remote (Berlin)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Consulting",
+        "Engineering"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/aaa-auctor-actor-advisor-gmbh/senior-it-architect-insurance-berlin-128532",
+      "postedAt": "2026-12-09T09:01:08Z"
+    },
+    {
+      "id": "arbeitnow:remote-senior-data-scientist-research-eu-uk-berlin-14591",
+      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
+      "company": "Makersite GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, fulltime permanent",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Python, PyTorch"
+          },
+          {
+            "icon": "briefcase",
+            "text": "7+ years of experience"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Python, PyTorch"
+          },
+          {
+            "icon": "briefcase",
+            "text": "7 ans d’expérience ou plus"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Python, PyTorch"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 7+"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Technology",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-14591",
+      "postedAt": "2026-12-09T03:31:26Z"
+    },
+    {
+      "id": "arbeitnow:remote-staff-solutions-architect-ai-subject-matter-expert-279399",
+      "title": "Staff Solutions Architect, AI Subject Matter Expert",
+      "company": "gitlab",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": null,
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Kubernetes"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Kubernetes"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Kubernetes"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "SA"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-staff-solutions-architect-ai-subject-matter-expert-279399",
+      "postedAt": "2026-12-08T21:55:19Z"
+    },
+    {
+      "id": "arbeitnow:remote-solutions-architect-nl-322627",
+      "title": "Solutions Architect - NL",
+      "company": "gitlab",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": null,
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "SA"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-solutions-architect-nl-322627",
+      "postedAt": "2026-12-08T21:55:19Z"
+    },
+    {
+      "id": "keejob:250829",
+      "title": "Infrastructure & Security Officer",
+      "company": "BANK ABC",
+      "location": "Tunis, Tunisia",
+      "region": "tunisia",
+      "workMode": "onsite",
+      "contract": "CDI",
+      "level": "mid",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "briefcase",
+            "text": "2+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, French"
+          },
+          {
+            "icon": "location",
+            "text": "On-site job"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "briefcase",
+            "text": "2 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, français"
+          },
+          {
+            "icon": "location",
+            "text": "Poste sur site"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 2+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الفرنسية"
+          },
+          {
+            "icon": "location",
+            "text": "العمل في المقر"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Banque / Assurances / Finance Marché"
+      ],
+      "source": "keejob",
+      "sourceName": "Keejob",
+      "url": "https://www.keejob.com/offres-emploi/250829/infrastructure-security-officer/",
+      "postedAt": "2026-12-07T23:00:00Z"
+    },
+    {
+      "id": "keejob:250807",
+      "title": "Data and Quality Expert",
+      "company": "ENPAL",
+      "location": "Tunis, Tunisia",
+      "region": "tunisia",
+      "workMode": "onsite",
+      "contract": "CDI",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "briefcase",
+            "text": "1+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: Spanish"
+          },
+          {
+            "icon": "location",
+            "text": "On-site job"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "briefcase",
+            "text": "1 an d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : espagnol"
+          },
+          {
+            "icon": "location",
+            "text": "Poste sur site"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 1+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإسبانية"
+          },
+          {
+            "icon": "location",
+            "text": "العمل في المقر"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Responsable Qualité"
+      ],
+      "source": "keejob",
+      "sourceName": "Keejob",
+      "url": "https://www.keejob.com/offres-emploi/250807/data-and-quality-expert/",
+      "postedAt": "2026-12-07T23:00:00Z"
+    },
+    {
+      "id": "keejob:250617",
+      "title": "Senior AI Engineer",
+      "company": "KARTAGO DATTES ET SNACKS KDS",
+      "location": "Tunis, Tunisia",
+      "region": "tunisia",
+      "workMode": "onsite",
+      "contract": "CDI",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Python, FastAPI, Docker"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: GCP, AWS"
+          },
+          {
+            "icon": "briefcase",
+            "text": "2+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Python, FastAPI, Docker"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : GCP, AWS"
+          },
+          {
+            "icon": "briefcase",
+            "text": "2 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Python, FastAPI, Docker"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: GCP, AWS"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 2+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Ingénieur En Intelligence Artificielle",
+        "Ingénieur / Industrie / Production",
+        "Ingénieur Informatique"
+      ],
+      "source": "keejob",
+      "sourceName": "Keejob",
+      "url": "https://www.keejob.com/offres-emploi/250617/senior-ai-engineer/",
+      "postedAt": "2026-12-06T23:00:00Z"
+    },
+    {
+      "id": "keejob:249972",
+      "title": "Ingénieur données et plateforme",
+      "company": "ECG ASSURANCES",
+      "location": "Tunis, Tunisia",
+      "region": "tunisia",
+      "workMode": "onsite",
+      "contract": "CDI",
+      "level": "mid",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Python, SQL"
+          },
+          {
+            "icon": "briefcase",
+            "text": "2+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, French"
+          },
+          {
+            "icon": "location",
+            "text": "On-site job"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Python, SQL"
+          },
+          {
+            "icon": "briefcase",
+            "text": "2 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, français"
+          },
+          {
+            "icon": "location",
+            "text": "Poste sur site"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Python, SQL"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 2+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الفرنسية"
+          },
+          {
+            "icon": "location",
+            "text": "العمل في المقر"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Chef De Projet Informatique",
+        "Ingénieur Informatique",
+        "Responsable Informatique"
+      ],
+      "source": "keejob",
+      "sourceName": "Keejob",
+      "url": "https://www.keejob.com/offres-emploi/249972/ing%C3%A9nieur-donn%C3%A9es-et-plateforme/",
+      "postedAt": "2026-12-06T23:00:00Z"
+    },
+    {
+      "id": "keejob:249971",
+      "title": "Ingénieur IA",
+      "company": "ECG ASSURANCES",
+      "location": "Tunis, Tunisia",
+      "region": "tunisia",
+      "workMode": "hybrid",
+      "contract": "CDI",
+      "level": "mid",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Python"
+          },
+          {
+            "icon": "briefcase",
+            "text": "2+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, French, Arabic"
+          },
+          {
+            "icon": "location",
+            "text": "Hybrid: office + remote days"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Python"
+          },
+          {
+            "icon": "briefcase",
+            "text": "2 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, français, arabe"
+          },
+          {
+            "icon": "location",
+            "text": "Hybride : bureau + télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Python"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 2+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الفرنسية، العربية"
+          },
+          {
+            "icon": "location",
+            "text": "عمل هجين: مكتب + عن بعد"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Ingénieur En Informatique Industrielle",
+        "Ingénieur En Intelligence Artificielle"
+      ],
+      "source": "keejob",
+      "sourceName": "Keejob",
+      "url": "https://www.keejob.com/offres-emploi/249971/ing%C3%A9nieur-ia/",
+      "postedAt": "2026-12-06T23:00:00Z"
+    },
+    {
+      "id": "keejob:250638",
+      "title": "Ingénieur IA – Opérations & Logistique",
+      "company": "NEO SUPPORT",
+      "location": "Tunis, Tunisia",
+      "region": "tunisia",
+      "workMode": "onsite",
+      "contract": "CDI",
+      "level": "junior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: PostgreSQL, Python, SQL"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: Docker"
+          },
+          {
+            "icon": "briefcase",
+            "text": "1+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, French"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : PostgreSQL, Python, SQL"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : Docker"
+          },
+          {
+            "icon": "briefcase",
+            "text": "1 an d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, français"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: PostgreSQL, Python, SQL"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: Docker"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 1+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الفرنسية"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Ingénieur En Intelligence Artificielle"
+      ],
+      "source": "keejob",
+      "sourceName": "Keejob",
+      "url": "https://www.keejob.com/offres-emploi/250638/ing%C3%A9nieur-ia-op%C3%A9rations-logistique-hf/",
+      "postedAt": "2026-12-03T23:00:00Z"
+    }
+  ]
+}
