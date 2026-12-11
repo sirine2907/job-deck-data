@@ -1,20 +1,81 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T10:16:30Z",
-  "count": 27,
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T20:20:23Z",
+  "count": 21,
   "jobs": [
     {
-      "id": "arbeitnow:junior-business-developer-entry-position-100-zurich-59737",
-      "title": "Junior Business Developer (Entry Position) – m/w/d, 100 %",
-      "company": "Me Group Switzerland",
-      "location": "Remote (Zürich)",
+      "id": "arbeitnow:istqb-softwaretester-qa-engineer-test-engineering-manager-web-fokus-remote-d-at-berlin-175462",
+      "title": "(ISTQB) Softwaretester / QA Engineer / Test Engineering Manager • Web-Fokus • Remote (D/AT) *",
+      "company": "Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation",
+      "location": "Remote (Berlin)",
       "region": "remote",
       "workMode": "remote",
-      "contract": "Unbefristeter arbeitsvertrag, berufseinstieg",
-      "level": "junior",
+      "contract": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "level": "senior",
       "salary": null,
       "summary": {
         "en": [
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Quality Assurance",
+        "Inspection"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-softwaretester-qa-engineer-test-engineering-manager-web-fokus-remote-d-at-berlin-175462",
+      "postedAt": "2026-12-11T16:30:49Z"
+    },
+    {
+      "id": "arbeitnow:devops-engineer-munich-486939",
+      "title": "DevOps Engineer (m/w/d)",
+      "company": "Alphapet Ventures GmbH",
+      "location": "Remote (Munich)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Docker, Terraform, AWS"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: Python"
+          },
           {
             "icon": "translate",
             "text": "Languages: German"
@@ -26,6 +87,14 @@
         ],
         "fr": [
           {
+            "icon": "code",
+            "text": "Stack : Docker, Terraform, AWS"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : Python"
+          },
+          {
             "icon": "translate",
             "text": "Langues : allemand"
           },
@@ -36,8 +105,352 @@
         ],
         "ar": [
           {
+            "icon": "code",
+            "text": "التقنيات: Docker, Terraform, AWS"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: Python"
+          },
+          {
             "icon": "translate",
             "text": "اللغات: الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "System and Network Administration"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-486939",
+      "postedAt": "2026-12-11T16:30:49Z"
+    },
+    {
+      "id": "arbeitnow:devops-engineer-munich-167817",
+      "title": "DevOps Engineer (m/f/d)",
+      "company": "Alphapet Ventures GmbH",
+      "location": "Remote (Munich)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Permanent employment, professional / experienced",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Docker, Terraform, AWS"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: Python"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Docker, Terraform, AWS"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : Python"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Docker, Terraform, AWS"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: Python"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "System and Network Administration"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-167817",
+      "postedAt": "2026-12-11T16:30:49Z"
+    },
+    {
+      "id": "arbeitnow:remote-3d-chiplet-engineer-grenoble-4301",
+      "title": "3D Chiplet Engineer",
+      "company": "Vertical Compute",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, fulltime permanent",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "briefcase",
+            "text": "5+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "briefcase",
+            "text": "5 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 5+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "System & Product",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/vertical-compute/remote-3d-chiplet-engineer-grenoble-4301",
+      "postedAt": "2026-12-11T15:31:27Z"
+    },
+    {
+      "id": "arbeitnow:remote-software-architect-team-lead-grenoble-97798",
+      "title": "Software Architect  & Team lead",
+      "company": "Vertical Compute",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, fulltime permanent",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "briefcase",
+            "text": "10+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "briefcase",
+            "text": "10 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 10+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "System & Product",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/vertical-compute/remote-software-architect-team-lead-grenoble-97798",
+      "postedAt": "2026-12-11T15:31:27Z"
+    },
+    {
+      "id": "jobicy:168504",
+      "title": "Software Engineer",
+      "company": "Carrot",
+      "location": "Remote (Anywhere)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full-Time",
+      "level": "senior",
+      "salary": {
+        "min": 98000,
+        "max": 120000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: C#, .NET, TypeScript"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: React, SQL, Azure"
+          },
+          {
+            "icon": "briefcase",
+            "text": "2+ years of experience"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : C#, .NET, TypeScript"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : React, SQL, Azure"
+          },
+          {
+            "icon": "briefcase",
+            "text": "2 ans d’expérience ou plus"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: C#, .NET, TypeScript"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: React, SQL, Azure"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 2+"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/168504-software-engineer-19",
+      "postedAt": "2026-12-11T12:45:46Z"
+    },
+    {
+      "id": "arbeitnow:senior-business-development-manager-software-engineering-services-berlin-13889",
+      "title": "Senior Business Development Manager (m/w/d) Software Engineering Services",
+      "company": "Windhoff Group",
+      "location": "Remote (Berlin)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Unbefristeter arbeitsvertrag, teamleitung",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
           },
           {
             "icon": "location",
@@ -52,33 +465,28 @@
       ],
       "source": "arbeitnow",
       "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/me-group-switzerland/junior-business-developer-entry-position-100-zurich-59737",
-      "postedAt": "2026-12-10T09:00:53Z"
+      "url": "https://www.arbeitnow.com/jobs/companies/windhoff-group/senior-business-development-manager-software-engineering-services-berlin-13889",
+      "postedAt": "2026-12-11T10:00:55Z"
     },
     {
-      "id": "jobicy:168264",
-      "title": "Customer Reliability Engineer - Infrastructure - Ireland",
-      "company": "Astronomer",
-      "location": "Remote (Europe)",
+      "id": "arbeitnow:remote-senior-cloud-engineer-cologne-104568",
+      "title": "Senior Cloud Engineer (f/m/d)",
+      "company": "Trusted Shops SE (DE)",
+      "location": "Remote",
       "region": "remote",
       "workMode": "remote",
-      "contract": "Full-Time",
-      "level": "mid",
-      "salary": {
-        "min": 80000,
-        "max": 85000,
-        "currency": "EUR",
-        "period": "year"
-      },
+      "contract": "Mid, fulltime permanent",
+      "level": "senior",
+      "salary": null,
       "summary": {
         "en": [
           {
             "icon": "code",
-            "text": "Stack: Kubernetes, AWS, GCP"
+            "text": "Stack: AWS, Terraform, TypeScript"
           },
           {
             "icon": "stack",
-            "text": "Also: Azure, Python"
+            "text": "Also: Python, Docker"
           },
           {
             "icon": "briefcase",
@@ -92,11 +500,11 @@
         "fr": [
           {
             "icon": "code",
-            "text": "Stack : Kubernetes, AWS, GCP"
+            "text": "Stack : AWS, Terraform, TypeScript"
           },
           {
             "icon": "stack",
-            "text": "Aussi : Azure, Python"
+            "text": "Aussi : Python, Docker"
           },
           {
             "icon": "briefcase",
@@ -110,11 +518,11 @@
         "ar": [
           {
             "icon": "code",
-            "text": "التقنيات: Kubernetes, AWS, GCP"
+            "text": "التقنيات: AWS, Terraform, TypeScript"
           },
           {
             "icon": "stack",
-            "text": "أيضا: Azure, Python"
+            "text": "أيضا: Python, Docker"
           },
           {
             "icon": "briefcase",
@@ -128,18 +536,95 @@
       },
       "summaryBy": "rules",
       "tags": [
-        "DevOps & Infrastructure"
+        "Tech",
+        "Remote"
       ],
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/168264-customer-reliability-engineer-infrastructure-ireland",
-      "postedAt": "2026-12-10T04:53:53Z"
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/trusted-shops-se-de/remote-senior-cloud-engineer-cologne-104568",
+      "postedAt": "2026-12-11T09:31:26Z"
     },
     {
-      "id": "jobicy:160701",
-      "title": "Staff Backend Software Engineer",
-      "company": "Notabene",
-      "location": "Remote (EMEA)",
+      "id": "arbeitnow:remote-senior-cloud-security-engineer-koln-137872",
+      "title": "Senior Cloud Security Engineer (m/f/d)",
+      "company": "epilot GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, fulltime permanent",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: AWS, Python, TypeScript"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: Terraform"
+          },
+          {
+            "icon": "briefcase",
+            "text": "6+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : AWS, Python, TypeScript"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : Terraform"
+          },
+          {
+            "icon": "briefcase",
+            "text": "6 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: AWS, Python, TypeScript"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: Terraform"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 6+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Tech",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-cloud-security-engineer-koln-137872",
+      "postedAt": "2026-12-11T09:31:21Z"
+    },
+    {
+      "id": "jobicy:168467",
+      "title": "Mid/Senior Backend Engineer (Banking)",
+      "company": "Solidgate",
+      "location": "Remote (Europe)",
       "region": "remote",
       "workMode": "remote",
       "contract": "Full-Time",
@@ -149,15 +634,15 @@
         "en": [
           {
             "icon": "code",
-            "text": "Stack: Ruby on Rails, Node.js, Java"
+            "text": "Stack: Swift, Node.js, TypeScript"
           },
           {
             "icon": "stack",
-            "text": "Also: Kotlin, Rust, C#"
+            "text": "Also: SQL, PostgreSQL, Docker"
           },
           {
             "icon": "briefcase",
-            "text": "8+ years of experience"
+            "text": "10+ years of experience"
           },
           {
             "icon": "location",
@@ -167,15 +652,15 @@
         "fr": [
           {
             "icon": "code",
-            "text": "Stack : Ruby on Rails, Node.js, Java"
+            "text": "Stack : Swift, Node.js, TypeScript"
           },
           {
             "icon": "stack",
-            "text": "Aussi : Kotlin, Rust, C#"
+            "text": "Aussi : SQL, PostgreSQL, Docker"
           },
           {
             "icon": "briefcase",
-            "text": "8 ans d’expérience ou plus"
+            "text": "10 ans d’expérience ou plus"
           },
           {
             "icon": "location",
@@ -185,15 +670,15 @@
         "ar": [
           {
             "icon": "code",
-            "text": "التقنيات: Ruby on Rails, Node.js, Java"
+            "text": "التقنيات: Swift, Node.js, TypeScript"
           },
           {
             "icon": "stack",
-            "text": "أيضا: Kotlin, Rust, C#"
+            "text": "أيضا: SQL, PostgreSQL, Docker"
           },
           {
             "icon": "briefcase",
-            "text": "سنوات الخبرة: 8+"
+            "text": "سنوات الخبرة: 10+"
           },
           {
             "icon": "location",
@@ -207,8 +692,122 @@
       ],
       "source": "jobicy",
       "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/160701-staff-backend-software-engineer",
-      "postedAt": "2026-12-10T03:13:13Z"
+      "url": "https://jobicy.com/jobs/168467-mid-senior-backend-engineer-banking",
+      "postedAt": "2026-12-11T08:27:19Z"
+    },
+    {
+      "id": "jobicy:168466",
+      "title": "Staff Product Manager, Mobile",
+      "company": "Stripe",
+      "location": "Remote (EMEA, Canada, USA)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full-Time",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "briefcase",
+            "text": "8+ years of experience"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "briefcase",
+            "text": "8 ans d’expérience ou plus"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 8+"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Product & Operations"
+      ],
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/168466-staff-product-manager-mobile-2",
+      "postedAt": "2026-12-11T08:27:01Z"
+    },
+    {
+      "id": "keejob:250991",
+      "title": "Business Developer (H/F)",
+      "company": "HR HOUSE INTERNATIONAL",
+      "location": "Tunis, Tunisia",
+      "region": "tunisia",
+      "workMode": "onsite",
+      "contract": "CDI",
+      "level": "mid",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "briefcase",
+            "text": "2+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: French"
+          },
+          {
+            "icon": "location",
+            "text": "On-site job"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "briefcase",
+            "text": "2 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : français"
+          },
+          {
+            "icon": "location",
+            "text": "Poste sur site"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 2+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الفرنسية"
+          },
+          {
+            "icon": "location",
+            "text": "العمل في المقر"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Commercial Sénior"
+      ],
+      "source": "keejob",
+      "sourceName": "Keejob",
+      "url": "https://www.keejob.com/offres-emploi/250991/business-developer-hf/",
+      "postedAt": "2026-12-10T23:00:00Z"
     },
     {
       "id": "keejob:250387",
@@ -283,7 +882,7 @@
       "source": "keejob",
       "sourceName": "Keejob",
       "url": "https://www.keejob.com/offres-emploi/250387/designer-uiux-hf/",
-      "postedAt": "2026-12-09T23:00:00Z"
+      "postedAt": "2026-12-10T23:00:00Z"
     },
     {
       "id": "keejob:250318",
@@ -360,75 +959,23 @@
       "source": "keejob",
       "sourceName": "Keejob",
       "url": "https://www.keejob.com/offres-emploi/250318/ing%C3%A9nieur-support-it-oilgas/",
-      "postedAt": "2026-12-09T23:00:00Z"
+      "postedAt": "2026-12-10T23:00:00Z"
     },
     {
-      "id": "arbeitnow:remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-393729",
-      "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
+      "id": "arbeitnow:remote-product-designer-18890",
+      "title": "Product Designer",
+      "company": "Swarmaero",
       "location": "Remote",
       "region": "remote",
       "workMode": "remote",
-      "contract": "Experienced, fulltime permanent",
+      "contract": "Full Time",
       "level": null,
       "salary": null,
       "summary": {
         "en": [
           {
             "icon": "code",
-            "text": "Stack: Kubernetes"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Kubernetes"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Kubernetes"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Customer Cluster Justice",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-393729",
-      "postedAt": "2026-12-09T21:51:35Z"
-    },
-    {
-      "id": "arbeitnow:remote-senior-gca-infrastructure-engineer-bonn-161969",
-      "title": "Senior GCA Infrastructure Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Experienced, freelance",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Kubernetes, Python, Terraform"
+            "text": "Stack: Figma"
           },
           {
             "icon": "translate",
@@ -442,7 +989,7 @@
         "fr": [
           {
             "icon": "code",
-            "text": "Stack : Kubernetes, Python, Terraform"
+            "text": "Stack : Figma"
           },
           {
             "icon": "translate",
@@ -456,7 +1003,7 @@
         "ar": [
           {
             "icon": "code",
-            "text": "التقنيات: Kubernetes, Python, Terraform"
+            "text": "التقنيات: Figma"
           },
           {
             "icon": "translate",
@@ -470,831 +1017,12 @@
       },
       "summaryBy": "rules",
       "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
+        "Legion"
       ],
       "source": "arbeitnow",
       "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-161969",
-      "postedAt": "2026-12-09T21:51:35Z"
-    },
-    {
-      "id": "arbeitnow:remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-344524",
-      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Experienced, freelance",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Kubernetes, Go, Python"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Kubernetes, Go, Python"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Kubernetes, Go, Python"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-344524",
-      "postedAt": "2026-12-09T21:51:35Z"
-    },
-    {
-      "id": "arbeitnow:remote-senior-service-mesh-engineer-linkerd-multicluster-bonn-495602",
-      "title": "Senior Service Mesh Engineer – Linkerd & Multicluster (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Experienced, freelance",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Kubernetes, Node.js, Rust"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: Go"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Kubernetes, Node.js, Rust"
-          },
-          {
-            "icon": "stack",
-            "text": "Aussi : Go"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Kubernetes, Node.js, Rust"
-          },
-          {
-            "icon": "stack",
-            "text": "أيضا: Go"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-service-mesh-engineer-linkerd-multicluster-bonn-495602",
-      "postedAt": "2026-12-09T21:51:35Z"
-    },
-    {
-      "id": "arbeitnow:remote-data-engineering-manager-rotterdam-130261",
-      "title": "Data Engineering Manager",
-      "company": "All Your BI",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Mid, fulltime permanent",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Azure, SQL, Python"
-          },
-          {
-            "icon": "briefcase",
-            "text": "8+ years of experience"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Azure, SQL, Python"
-          },
-          {
-            "icon": "briefcase",
-            "text": "8 ans d’expérience ou plus"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Azure, SQL, Python"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 8+"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Delivery",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/all-your-bi/remote-data-engineering-manager-rotterdam-130261",
-      "postedAt": "2026-12-09T15:31:26Z"
-    },
-    {
-      "id": "arbeitnow:remote-software-test-engineer-bern-497135",
-      "title": "Software Test Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Experienced, fulltime permanent",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Azure"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: German"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Azure"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : allemand"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Azure"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الألمانية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Software Engineering",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-497135",
-      "postedAt": "2026-12-09T12:51:43Z"
-    },
-    {
-      "id": "arbeitnow:senior-it-systems-engineer-microsoft-365-endpoint-security-automation-berlin-264361",
-      "title": "Senior IT Systems Engineer (m/w/d) – Microsoft 365, Endpoint Security & Automation",
-      "company": "Raya Diagnostics GmbH",
-      "location": "Remote (Berlin)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Azure, Terraform"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Azure, Terraform"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Azure, Terraform"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Remote",
-        "System and Network Administration"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/raya-diagnostics-gmbh/senior-it-systems-engineer-microsoft-365-endpoint-security-automation-berlin-264361",
-      "postedAt": "2026-12-09T10:31:30Z"
-    },
-    {
-      "id": "arbeitnow:full-stack-entwicklerin-berlin-105224",
-      "title": "Full-Stack Entwickler:in (m/w/d)",
-      "company": "KassenKompass GmbH",
-      "location": "Remote (Berlin)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Befristeter arbeitsvertrag, berufserfahren",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: TypeScript, JavaScript, React"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: React Native, Node.js, Python"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : TypeScript, JavaScript, React"
-          },
-          {
-            "icon": "stack",
-            "text": "Aussi : React Native, Node.js, Python"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: TypeScript, JavaScript, React"
-          },
-          {
-            "icon": "stack",
-            "text": "أيضا: React Native, Node.js, Python"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Remote",
-        "Software Development"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/kassenkompass-gmbh/full-stack-entwicklerin-berlin-105224",
-      "postedAt": "2026-12-09T10:01:25Z"
-    },
-    {
-      "id": "arbeitnow:remote-software-engineer-applied-ai-464399",
-      "title": "Software Engineer, Applied AI",
-      "company": "Circuithub",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Full Time",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: TypeScript, React, Python"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: FastAPI, PostgreSQL, Terraform"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : TypeScript, React, Python"
-          },
-          {
-            "icon": "stack",
-            "text": "Aussi : FastAPI, PostgreSQL, Terraform"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: TypeScript, React, Python"
-          },
-          {
-            "icon": "stack",
-            "text": "أيضا: FastAPI, PostgreSQL, Terraform"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-applied-ai-464399",
-      "postedAt": "2026-12-09T09:40:08Z"
-    },
-    {
-      "id": "arbeitnow:remote-software-engineer-product-324943",
-      "title": "Software Engineer, Product",
-      "company": "Circuithub",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Full Time",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: PostgreSQL"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : PostgreSQL"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: PostgreSQL"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-product-324943",
-      "postedAt": "2026-12-09T09:40:08Z"
-    },
-    {
-      "id": "arbeitnow:remote-software-engineer-front-end-design-153695",
-      "title": "Software Engineer, Front End & Design",
-      "company": "Circuithub",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Full Time",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: TypeScript, React"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : TypeScript, React"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: TypeScript, React"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-front-end-design-153695",
-      "postedAt": "2026-12-09T09:40:08Z"
-    },
-    {
-      "id": "arbeitnow:remote-software-engineer-computer-vision-168372",
-      "title": "Software Engineer, Computer Vision",
-      "company": "Circuithub",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Full Time",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Python, PyTorch, PostgreSQL"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Python, PyTorch, PostgreSQL"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Python, PyTorch, PostgreSQL"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-computer-vision-168372",
-      "postedAt": "2026-12-09T09:40:08Z"
-    },
-    {
-      "id": "arbeitnow:remote-software-engineer-robotics-387379",
-      "title": "Software Engineer, Robotics",
-      "company": "Circuithub",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Full Time",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Python, Rust, PyTorch"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: PostgreSQL"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Python, Rust, PyTorch"
-          },
-          {
-            "icon": "stack",
-            "text": "Aussi : PostgreSQL"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Python, Rust, PyTorch"
-          },
-          {
-            "icon": "stack",
-            "text": "أيضا: PostgreSQL"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-robotics-387379",
-      "postedAt": "2026-12-09T09:40:08Z"
-    },
-    {
-      "id": "arbeitnow:senior-it-architect-insurance-berlin-128532",
-      "title": "(Senior) IT-Architect Insurance (m/w/d)",
-      "company": "AAA Auctor Actor Advisor GmbH",
-      "location": "Remote (Berlin)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Remote",
-        "Consulting",
-        "Engineering"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/aaa-auctor-actor-advisor-gmbh/senior-it-architect-insurance-berlin-128532",
-      "postedAt": "2026-12-09T09:01:08Z"
-    },
-    {
-      "id": "arbeitnow:remote-staff-solutions-architect-ai-subject-matter-expert-279399",
-      "title": "Staff Solutions Architect, AI Subject Matter Expert",
-      "company": "gitlab",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": null,
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Kubernetes"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Kubernetes"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Kubernetes"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "SA"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-staff-solutions-architect-ai-subject-matter-expert-279399",
-      "postedAt": "2026-12-08T21:55:19Z"
-    },
-    {
-      "id": "arbeitnow:remote-solutions-architect-nl-322627",
-      "title": "Solutions Architect - NL",
-      "company": "gitlab",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": null,
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "SA"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-solutions-architect-nl-322627",
-      "postedAt": "2026-12-08T21:55:19Z"
+      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-product-designer-18890",
+      "postedAt": "2026-12-10T21:40:11Z"
     },
     {
       "id": "keejob:250829",
