@@ -1,8 +1,1017 @@
 {
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T23:57:26Z",
-  "count": 29,
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T14:59:10Z",
+  "count": 30,
   "jobs": [
+    {
+      "id": "arbeitnow:devops-engineer-munich-354506",
+      "title": "DevOps Engineer (m/f/d)",
+      "company": "Alphapet Ventures GmbH",
+      "location": "Remote (Munich)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Permanent employment, professional / experienced",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Docker, Terraform, AWS"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: Python"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Docker, Terraform, AWS"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : Python"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Docker, Terraform, AWS"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: Python"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "System and Network Administration"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-354506",
+      "postedAt": "2026-12-16T14:00:42Z"
+    },
+    {
+      "id": "arbeitnow:data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
+      "title": "Data & ML Engineer – Music Data Infrastructure & Intelligence",
+      "company": "nowon AG",
+      "location": "Remote (Lucerne)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Permanent employment, professional / experienced",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Python, SQL"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Python, SQL"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Python, SQL"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Data Scientist"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/nowon-ag/data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
+      "postedAt": "2026-12-16T12:32:03Z"
+    },
+    {
+      "id": "arbeitnow:freelance-senior-typescript-nextjs-engineers-german-c1-front-end-back-end-ops-ux-ui-london-398635",
+      "title": "Freelance Senior TypeScript / Next.js Engineers (m/f/d), German C1: front end, back end, ops, UX/UI",
+      "company": "B-works",
+      "location": "Remote (London)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Freelancer / independent contractor, freelance, professional / experienced",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: TypeScript, Next.js, React"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: PostgreSQL"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : TypeScript, Next.js, React"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : PostgreSQL"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: TypeScript, Next.js, React"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: PostgreSQL"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/b-works/freelance-senior-typescript-nextjs-engineers-german-c1-front-end-back-end-ops-ux-ui-london-398635",
+      "postedAt": "2026-12-16T11:00:52Z"
+    },
+    {
+      "id": "jobicy:169462",
+      "title": "Platform Engineering Lead [gn] – Data Intelligence Platform",
+      "company": "Actian",
+      "location": "Remote (France, Germany +3)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full-Time",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: AWS, Azure, GCP"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: Kubernetes, Terraform"
+          },
+          {
+            "icon": "briefcase",
+            "text": "10+ years of experience"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : AWS, Azure, GCP"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : Kubernetes, Terraform"
+          },
+          {
+            "icon": "briefcase",
+            "text": "10 ans d’expérience ou plus"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: AWS, Azure, GCP"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: Kubernetes, Terraform"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 10+"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/169462-platform-engineering-lead-gn-data-intelligence-platform",
+      "postedAt": "2026-12-16T10:45:32Z"
+    },
+    {
+      "id": "arbeitnow:freelance-senior-drupal-back-end-lead-remote-berlin-77577",
+      "title": "Freelance Senior Drupal Back-end Lead (m/f/d), remote",
+      "company": "B-works",
+      "location": "Remote (Berlin)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Freelancer / independent contractor, freelance, professional / experienced",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "briefcase",
+            "text": "5+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "briefcase",
+            "text": "5 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 5+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Web Development"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-senior-drupal-back-end-lead-remote-berlin-77577",
+      "postedAt": "2026-12-16T10:31:24Z"
+    },
+    {
+      "id": "arbeitnow:freelance-devops-engineer-drupal-hosting-and-ci-cd-part-time-remote-berlin-69098",
+      "title": "Freelance DevOps Engineer, Drupal Hosting and CI/CD (m/f/d), part-time, remote",
+      "company": "B-works",
+      "location": "Remote (Berlin)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Freelancer / independent contractor, freelance, professional / experienced",
+      "level": "mid",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Kubernetes, PHP, PostgreSQL"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: Docker"
+          },
+          {
+            "icon": "briefcase",
+            "text": "4+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Kubernetes, PHP, PostgreSQL"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : Docker"
+          },
+          {
+            "icon": "briefcase",
+            "text": "4 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Kubernetes, PHP, PostgreSQL"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: Docker"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 4+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "System and Network Administration"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-devops-engineer-drupal-hosting-and-ci-cd-part-time-remote-berlin-69098",
+      "postedAt": "2026-12-16T10:00:55Z"
+    },
+    {
+      "id": "arbeitnow:freelance-qa-engineer-drupal-and-accessibility-part-time-remote-berlin-15848",
+      "title": "Freelance QA Engineer, Drupal and Accessibility (m/f/d), part-time, remote",
+      "company": "B-works",
+      "location": "Remote (Berlin)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Freelancer / independent contractor, freelance, professional / experienced",
+      "level": "mid",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "briefcase",
+            "text": "3+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "briefcase",
+            "text": "3 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 3+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Quality Assurance",
+        "Inspection"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-qa-engineer-drupal-and-accessibility-part-time-remote-berlin-15848",
+      "postedAt": "2026-12-16T10:00:55Z"
+    },
+    {
+      "id": "arbeitnow:freelance-senior-drupal-front-end-developer-remote-berlin-110898",
+      "title": "Freelance Senior Drupal Front-end Developer (m/f/d), remote",
+      "company": "B-works",
+      "location": "Remote (Berlin)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Freelancer / independent contractor, freelance, professional / experienced",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: JavaScript"
+          },
+          {
+            "icon": "briefcase",
+            "text": "5+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : JavaScript"
+          },
+          {
+            "icon": "briefcase",
+            "text": "5 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: JavaScript"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 5+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Web Development"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-senior-drupal-front-end-developer-remote-berlin-110898",
+      "postedAt": "2026-12-16T10:00:55Z"
+    },
+    {
+      "id": "arbeitnow:freelance-drupal-back-end-developer-migration-remote-berlin-247948",
+      "title": "Freelance Drupal Back-end Developer, Migration (m/f/d), remote",
+      "company": "B-works",
+      "location": "Remote (Berlin)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Freelancer / independent contractor, freelance, professional / experienced",
+      "level": "mid",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: PHP"
+          },
+          {
+            "icon": "briefcase",
+            "text": "4+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : PHP"
+          },
+          {
+            "icon": "briefcase",
+            "text": "4 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: PHP"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 4+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Web Development"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-drupal-back-end-developer-migration-remote-berlin-247948",
+      "postedAt": "2026-12-16T10:00:54Z"
+    },
+    {
+      "id": "arbeitnow:remote-senior-ai-ml-engineer-berlin-180648",
+      "title": "Senior AI/ML Engineer (m/w/d)",
+      "company": "Recare Deutschland GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, fulltime permanent",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Python, AWS, FastAPI"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: Django"
+          },
+          {
+            "icon": "briefcase",
+            "text": "8+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Python, AWS, FastAPI"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : Django"
+          },
+          {
+            "icon": "briefcase",
+            "text": "8 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Python, AWS, FastAPI"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: Django"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 8+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Engineering",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-ai-ml-engineer-berlin-180648",
+      "postedAt": "2026-12-16T09:31:21Z"
+    },
+    {
+      "id": "arbeitnow:remote-senior-product-engineer-240577",
+      "title": "Senior Product Engineer",
+      "company": "prolific",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": null,
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: TypeScript, JavaScript, Python"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: AWS, GCP, Azure"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : TypeScript, JavaScript, Python"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : AWS, GCP, Azure"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: TypeScript, JavaScript, Python"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: AWS, GCP, Azure"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Engineering"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-senior-product-engineer-240577",
+      "postedAt": "2026-12-16T06:55:28Z"
+    },
+    {
+      "id": "keejob:251152",
+      "title": "Chargé(e) recrutement & Business Developer IT",
+      "company": "MOI EN MIEUX",
+      "location": "El Kram, Tunisia",
+      "region": "tunisia",
+      "workMode": "onsite",
+      "contract": "CDI",
+      "level": "mid",
+      "salary": {
+        "min": 1500,
+        "max": 1800,
+        "currency": "TND",
+        "period": "month"
+      },
+      "summary": {
+        "en": [
+          {
+            "icon": "briefcase",
+            "text": "2+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, French"
+          },
+          {
+            "icon": "location",
+            "text": "On-site job"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "briefcase",
+            "text": "2 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, français"
+          },
+          {
+            "icon": "location",
+            "text": "Poste sur site"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 2+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الفرنسية"
+          },
+          {
+            "icon": "location",
+            "text": "العمل في المقر"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Commercial Junior",
+        "Commercial Sénior",
+        "Conseiller En Recrutement"
+      ],
+      "source": "keejob",
+      "sourceName": "Keejob",
+      "url": "https://www.keejob.com/offres-emploi/251152/charg%C3%A9e-recrutement-business-developer-it/",
+      "postedAt": "2026-12-15T23:00:00Z"
+    },
+    {
+      "id": "keejob:250387",
+      "title": "Designer UI/UX (H/F)",
+      "company": "ECG ASSURANCES",
+      "location": "Tunis, Tunisia",
+      "region": "tunisia",
+      "workMode": "onsite",
+      "contract": "CDI",
+      "level": "mid",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Figma"
+          },
+          {
+            "icon": "briefcase",
+            "text": "2+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: French"
+          },
+          {
+            "icon": "location",
+            "text": "On-site job"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Figma"
+          },
+          {
+            "icon": "briefcase",
+            "text": "2 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : français"
+          },
+          {
+            "icon": "location",
+            "text": "Poste sur site"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Figma"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 2+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الفرنسية"
+          },
+          {
+            "icon": "location",
+            "text": "العمل في المقر"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Informatique / Multimédia"
+      ],
+      "source": "keejob",
+      "sourceName": "Keejob",
+      "url": "https://www.keejob.com/offres-emploi/250387/designer-uiux-hf/",
+      "postedAt": "2026-12-15T23:00:00Z"
+    },
+    {
+      "id": "keejob:250318",
+      "title": "Ingénieur Support IT (Oil&Gas)",
+      "company": "PARTNER RECRUITMENT",
+      "location": "Tunis, Tunisia",
+      "region": "tunisia",
+      "workMode": "onsite",
+      "contract": "CDI",
+      "level": "mid",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: SQL"
+          },
+          {
+            "icon": "briefcase",
+            "text": "2+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, French"
+          },
+          {
+            "icon": "location",
+            "text": "On-site job"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : SQL"
+          },
+          {
+            "icon": "briefcase",
+            "text": "2 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, français"
+          },
+          {
+            "icon": "location",
+            "text": "Poste sur site"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: SQL"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 2+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الفرنسية"
+          },
+          {
+            "icon": "location",
+            "text": "العمل في المقر"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Chef De Projet Informatique",
+        "Consultant Spécialisé En Sécurité Des Réseaux Et Systèmes",
+        "Directeur Du Service Informatique (Dsi)"
+      ],
+      "source": "keejob",
+      "sourceName": "Keejob",
+      "url": "https://www.keejob.com/offres-emploi/250318/ing%C3%A9nieur-support-it-oilgas/",
+      "postedAt": "2026-12-15T23:00:00Z"
+    },
     {
       "id": "arbeitnow:senior-data-engineer-deutschlandweit-remote-oder-hybrid-in-berlin-102460",
       "title": "(Senior) Data Engineer (w/m/d) - deutschlandweit remote oder hybrid in Berlin",
@@ -78,82 +1087,6 @@
       "sourceName": "Arbeitnow",
       "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/senior-data-engineer-deutschlandweit-remote-oder-hybrid-in-berlin-102460",
       "postedAt": "2026-12-15T21:31:44Z"
-    },
-    {
-      "id": "arbeitnow:devops-engineer-munich-448766",
-      "title": "DevOps Engineer (m/f/d)",
-      "company": "Alphapet Ventures GmbH",
-      "location": "Remote (Munich)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Permanent employment, professional / experienced",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Docker, Terraform, AWS"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: Python"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English, German"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Docker, Terraform, AWS"
-          },
-          {
-            "icon": "stack",
-            "text": "Aussi : Python"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais, allemand"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Docker, Terraform, AWS"
-          },
-          {
-            "icon": "stack",
-            "text": "أيضا: Python"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية، الألمانية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Remote",
-        "System and Network Administration"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-448766",
-      "postedAt": "2026-12-15T19:30:37Z"
     },
     {
       "id": "arbeitnow:devops-engineer-munich-252446",
@@ -308,133 +1241,6 @@
       "postedAt": "2026-12-15T18:31:30Z"
     },
     {
-      "id": "arbeitnow:working-student-ai-developer-berlin-277420",
-      "title": "Working Student (m/w/d) – AI Developer",
-      "company": "Cyber Insight GmbH",
-      "location": "Remote (Berlin)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Working student (werkstudent), working student, no experience required / student",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Python, FastAPI, Docker"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: PostgreSQL"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English, German"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Python, FastAPI, Docker"
-          },
-          {
-            "icon": "stack",
-            "text": "Aussi : PostgreSQL"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais, allemand"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Python, FastAPI, Docker"
-          },
-          {
-            "icon": "stack",
-            "text": "أيضا: PostgreSQL"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية، الألمانية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Remote",
-        "Data Scientist"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/cyber-insight-gmbh/working-student-ai-developer-berlin-277420",
-      "postedAt": "2026-12-15T17:00:46Z"
-    },
-    {
-      "id": "arbeitnow:remote-integration-engineer-french-speaker-7719",
-      "title": "Integration Engineer (French Speaker)",
-      "company": "Constructor",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Full Time",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: JavaScript"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : JavaScript"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: JavaScript"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Engineering"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-integration-engineer-french-speaker-7719",
-      "postedAt": "2026-12-15T15:40:23Z"
-    },
-    {
       "id": "arbeitnow:operations-engineer-mit-schwerpunkt-monitoring-remote-berlin-276419",
       "title": "Operations Engineer mit Schwerpunkt Monitoring (m/w/d) - Remote",
       "company": "Medialine EuroTrade AG",
@@ -497,430 +1303,6 @@
       "sourceName": "Arbeitnow",
       "url": "https://www.arbeitnow.com/jobs/companies/medialine-eurotrade-ag/operations-engineer-mit-schwerpunkt-monitoring-remote-berlin-276419",
       "postedAt": "2026-12-15T14:01:09Z"
-    },
-    {
-      "id": "jobicy:169200",
-      "title": "Senior Solutions Engineer EMEA, GraphAware",
-      "company": "Neo4j",
-      "location": "Remote (Europe)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Full-Time",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Python, SQL, Docker"
-          },
-          {
-            "icon": "briefcase",
-            "text": "3+ years of experience"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Python, SQL, Docker"
-          },
-          {
-            "icon": "briefcase",
-            "text": "3 ans d’expérience ou plus"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Python, SQL, Docker"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 3+"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Sales"
-      ],
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/169200-senior-solutions-engineer-emea-graphaware-2",
-      "postedAt": "2026-12-15T13:40:00Z"
-    },
-    {
-      "id": "arbeitnow:remote-staff-applied-ai-scientist-449442",
-      "title": "Staff Applied AI Scientist",
-      "company": "Taskray",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Full Time",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Python, TypeScript"
-          },
-          {
-            "icon": "briefcase",
-            "text": "4+ years of experience"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Python, TypeScript"
-          },
-          {
-            "icon": "briefcase",
-            "text": "4 ans d’expérience ou plus"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Python, TypeScript"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 4+"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Engineering"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/taskray/remote-staff-applied-ai-scientist-449442",
-      "postedAt": "2026-12-15T12:40:15Z"
-    },
-    {
-      "id": "arbeitnow:ml-engineer-mlops-kubernetes-betrieb-und-ml-modelle-in-produktion-python-stuttgart-135958",
-      "title": "ML Engineer / MLOps – Kubernetes-Betrieb und ML-Modelle in Produktion, Python (m/w/d)",
-      "company": "Rockstardevelopers GmbH",
-      "location": "Remote (Berlin)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Kubernetes, Python, Docker"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: German"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Kubernetes, Python, Docker"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : allemand"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Kubernetes, Python, Docker"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الألمانية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Remote",
-        "Data Scientist"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ml-engineer-mlops-kubernetes-betrieb-und-ml-modelle-in-produktion-python-stuttgart-135958",
-      "postedAt": "2026-12-15T11:47:29Z"
-    },
-    {
-      "id": "arbeitnow:backend-developer-fur-amandomed-100-remote-berlin-314027",
-      "title": "Backend Developer (m/w/d) für AMANDOmed (100% Remote)",
-      "company": "PraxisServicePlus GmbH",
-      "location": "Remote (Berlin)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: React, Docker, SQL"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: Azure"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: German"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : React, Docker, SQL"
-          },
-          {
-            "icon": "stack",
-            "text": "Aussi : Azure"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : allemand"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: React, Docker, SQL"
-          },
-          {
-            "icon": "stack",
-            "text": "أيضا: Azure"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الألمانية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Remote",
-        "Software Development"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/praxisserviceplus-gmbh/backend-developer-fur-amandomed-100-remote-berlin-314027",
-      "postedAt": "2026-12-15T10:01:05Z"
-    },
-    {
-      "id": "arbeitnow:devops-engineer-kubernetes-openshift-betrieb-offentlicher-sektor-100-remote-in-deutschland-363106",
-      "title": "DevOps Engineer (m/w/d) Kubernetes & OpenShift Betrieb | Öffentlicher Sektor | 100 % remote in Deutschland",
-      "company": "ACT DIGITAL Deutschland GmbH",
-      "location": "Remote (Remote (Deutschland))",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Experienced, Permanent, Full time",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Kubernetes, Python, Terraform"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: German"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Kubernetes, Python, Terraform"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : allemand"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Kubernetes, Python, Terraform"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الألمانية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "DevOps",
-        "Terraform",
-        "Kubernetes",
-        "OpenShift",
-        "LI-Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/act-digital-deutschland-gmbh/devops-engineer-kubernetes-openshift-betrieb-offentlicher-sektor-100-remote-in-deutschland-363106",
-      "postedAt": "2026-12-15T03:12:48Z"
-    },
-    {
-      "id": "arbeitnow:devops-engineer-ki-plattform-offentlicher-sektor-100-remote-in-deutschland-452511",
-      "title": "DevOps Engineer (m/w/d) KI-Plattform | Öffentlicher Sektor | 100 % remote in Deutschland",
-      "company": "ACT DIGITAL Deutschland GmbH",
-      "location": "Remote (Remote (Deutschland))",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Experienced, Permanent, Full time",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Terraform, Kubernetes, SQL"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: Docker, Python, Java"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English, German"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Terraform, Kubernetes, SQL"
-          },
-          {
-            "icon": "stack",
-            "text": "Aussi : Docker, Python, Java"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais, allemand"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Terraform, Kubernetes, SQL"
-          },
-          {
-            "icon": "stack",
-            "text": "أيضا: Docker, Python, Java"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية، الألمانية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "DevOps",
-        "Terraform",
-        "Kubernetes",
-        "OpenShift",
-        "KI-Plattform"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/act-digital-deutschland-gmbh/devops-engineer-ki-plattform-offentlicher-sektor-100-remote-in-deutschland-452511",
-      "postedAt": "2026-12-15T03:12:48Z"
     },
     {
       "id": "keejob:251117",
@@ -1070,158 +1452,6 @@
       "postedAt": "2026-12-14T23:00:00Z"
     },
     {
-      "id": "keejob:250387",
-      "title": "Designer UI/UX (H/F)",
-      "company": "ECG ASSURANCES",
-      "location": "Tunis, Tunisia",
-      "region": "tunisia",
-      "workMode": "onsite",
-      "contract": "CDI",
-      "level": "mid",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Figma"
-          },
-          {
-            "icon": "briefcase",
-            "text": "2+ years of experience"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: French"
-          },
-          {
-            "icon": "location",
-            "text": "On-site job"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Figma"
-          },
-          {
-            "icon": "briefcase",
-            "text": "2 ans d’expérience ou plus"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : français"
-          },
-          {
-            "icon": "location",
-            "text": "Poste sur site"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Figma"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 2+"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الفرنسية"
-          },
-          {
-            "icon": "location",
-            "text": "العمل في المقر"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Informatique / Multimédia"
-      ],
-      "source": "keejob",
-      "sourceName": "Keejob",
-      "url": "https://www.keejob.com/offres-emploi/250387/designer-uiux-hf/",
-      "postedAt": "2026-12-14T23:00:00Z"
-    },
-    {
-      "id": "keejob:250318",
-      "title": "Ingénieur Support IT (Oil&Gas)",
-      "company": "PARTNER RECRUITMENT",
-      "location": "Tunis, Tunisia",
-      "region": "tunisia",
-      "workMode": "onsite",
-      "contract": "CDI",
-      "level": "mid",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: SQL"
-          },
-          {
-            "icon": "briefcase",
-            "text": "2+ years of experience"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English, French"
-          },
-          {
-            "icon": "location",
-            "text": "On-site job"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : SQL"
-          },
-          {
-            "icon": "briefcase",
-            "text": "2 ans d’expérience ou plus"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais, français"
-          },
-          {
-            "icon": "location",
-            "text": "Poste sur site"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: SQL"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 2+"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية، الفرنسية"
-          },
-          {
-            "icon": "location",
-            "text": "العمل في المقر"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Chef De Projet Informatique",
-        "Consultant Spécialisé En Sécurité Des Réseaux Et Systèmes",
-        "Directeur Du Service Informatique (Dsi)"
-      ],
-      "source": "keejob",
-      "sourceName": "Keejob",
-      "url": "https://www.keejob.com/offres-emploi/250318/ing%C3%A9nieur-support-it-oilgas/",
-      "postedAt": "2026-12-14T23:00:00Z"
-    },
-    {
       "id": "arbeitnow:senior-ict-system-engineer-vmware-infrastrukturmigration-22187-70-80-winterthur-452408",
       "title": "Senior ICT System Engineer – VMware & Infrastrukturmigration (22187 / 70–80 %)",
       "company": "IQ Plus AG",
@@ -1331,145 +1561,6 @@
       "sourceName": "Remote OK",
       "url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
       "postedAt": "2026-12-14T15:17:14Z"
-    },
-    {
-      "id": "arbeitnow:remote-software-test-engineer-bern-347797",
-      "title": "Software Test Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Experienced, fulltime permanent",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Azure"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English, German"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Azure"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais, allemand"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Azure"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية، الألمانية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Software Engineering",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-347797",
-      "postedAt": "2026-12-14T00:31:34Z"
-    },
-    {
-      "id": "remoteok:1138911",
-      "title": "AI Software Engineer",
-      "company": "Ensono",
-      "location": "Remote (Europe)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": null,
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Python, React, TypeScript"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: FastAPI, JavaScript, SQL"
-          },
-          {
-            "icon": "briefcase",
-            "text": "5+ years of experience"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Python, React, TypeScript"
-          },
-          {
-            "icon": "stack",
-            "text": "Aussi : FastAPI, JavaScript, SQL"
-          },
-          {
-            "icon": "briefcase",
-            "text": "5 ans d’expérience ou plus"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Python, React, TypeScript"
-          },
-          {
-            "icon": "stack",
-            "text": "أيضا: FastAPI, JavaScript, SQL"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 5+"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "programming"
-      ],
-      "source": "remoteok",
-      "sourceName": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
-      "postedAt": "2026-12-14T00:20:08Z"
     },
     {
       "id": "keejob:251031",
