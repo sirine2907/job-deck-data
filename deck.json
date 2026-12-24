@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T11:04:55Z",
-  "count": 34,
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T11:05:17Z",
+  "count": 32,
   "jobs": [
     {
-      "id": "arbeitnow:remote-senior-mobile-engineer-ios-android-germany-199303",
-      "title": "Senior Mobile Engineer iOS & Android (m/f/d)",
-      "company": "Hilobyaktiia",
-      "location": "Remote (Germany)",
+      "id": "arbeitnow:remote-senior-architect-enterprise-agentic-automation-delivery-solution-process-re-design-247146",
+      "title": "Senior Architect, Enterprise Agentic Automation (Delivery, Solution & Process Re-Design)",
+      "company": "Camunda",
+      "location": "Remote",
       "region": "remote",
       "workMode": "remote",
-      "contract": "mid-senior",
+      "contract": "Full Time",
       "level": "senior",
       "salary": null,
       "summary": {
         "en": [
           {
             "icon": "code",
-            "text": "Stack: Swift, Kotlin, Java"
+            "text": "Stack: Java, JavaScript"
           },
           {
-            "icon": "stack",
-            "text": "Also: MongoDB, SQL, AWS"
+            "icon": "briefcase",
+            "text": "7+ years of experience"
           },
           {
             "icon": "translate",
@@ -35,11 +35,11 @@
         "fr": [
           {
             "icon": "code",
-            "text": "Stack : Swift, Kotlin, Java"
+            "text": "Stack : Java, JavaScript"
           },
           {
-            "icon": "stack",
-            "text": "Aussi : MongoDB, SQL, AWS"
+            "icon": "briefcase",
+            "text": "7 ans d’expérience ou plus"
           },
           {
             "icon": "translate",
@@ -53,11 +53,11 @@
         "ar": [
           {
             "icon": "code",
-            "text": "التقنيات: Swift, Kotlin, Java"
+            "text": "التقنيات: Java, JavaScript"
           },
           {
-            "icon": "stack",
-            "text": "أيضا: MongoDB, SQL, AWS"
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 7+"
           },
           {
             "icon": "translate",
@@ -71,98 +71,20 @@
       },
       "summaryBy": "rules",
       "tags": [
-        "Medical Devices",
-        "Remote"
+        "Finance"
       ],
       "source": "arbeitnow",
       "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-senior-mobile-engineer-ios-android-germany-199303",
-      "postedAt": "2026-12-23T09:20:15Z"
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-architect-enterprise-agentic-automation-delivery-solution-process-re-design-247146",
+      "postedAt": "2026-12-24T09:40:16Z"
     },
     {
-      "id": "arbeitnow:remote-senior-backend-engineer-architecture-germany-157483",
-      "title": "Senior Backend Engineer Architecture (m/f/d)",
-      "company": "Hilobyaktiia",
+      "id": "arbeitnow:remote-test-automation-engineer-with-devops-skills-germany-91275",
+      "title": "Test Automation Engineer with DevOps Skills (m/f/d)",
+      "company": "Fioneer",
       "location": "Remote (Germany)",
       "region": "remote",
       "workMode": "remote",
-      "contract": "Full time, mid-senior",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Java, SQL, MongoDB"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: PostgreSQL, AWS, Docker"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Java, SQL, MongoDB"
-          },
-          {
-            "icon": "stack",
-            "text": "Aussi : PostgreSQL, AWS, Docker"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Java, SQL, MongoDB"
-          },
-          {
-            "icon": "stack",
-            "text": "أيضا: PostgreSQL, AWS, Docker"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Medical Devices",
-        "Software Engineering",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-senior-backend-engineer-architecture-germany-157483",
-      "postedAt": "2026-12-23T09:20:15Z"
-    },
-    {
-      "id": "arbeitnow:remote-machine-learning-engineer-part-time-french-english-france-154718",
-      "title": "Machine Learning Engineer (Part-Time | French & English)",
-      "company": "Intetics 2",
-      "location": "Remote (France)",
-      "region": "remote",
-      "workMode": "remote",
       "contract": null,
       "level": "mid",
       "salary": null,
@@ -170,423 +92,11 @@
         "en": [
           {
             "icon": "code",
-            "text": "Stack: Python, PyTorch, TensorFlow"
+            "text": "Stack: Docker, Python, Azure"
           },
           {
             "icon": "briefcase",
             "text": "3+ years of experience"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English, French"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Python, PyTorch, TensorFlow"
-          },
-          {
-            "icon": "briefcase",
-            "text": "3 ans d’expérience ou plus"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais, français"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Python, PyTorch, TensorFlow"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 3+"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية، الفرنسية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Information Technology and Services",
-        "Machine Learning",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-machine-learning-engineer-part-time-french-english-france-154718",
-      "postedAt": "2026-12-23T08:20:20Z"
-    },
-    {
-      "id": "arbeitnow:remote-data-scientist-part-time-french-english-france-496534",
-      "title": "Data Scientist (Part-Time | French & English)",
-      "company": "Intetics 2",
-      "location": "Remote (France)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": null,
-      "level": "mid",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Python, SQL, PyTorch"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: TensorFlow"
-          },
-          {
-            "icon": "briefcase",
-            "text": "3+ years of experience"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English, French"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Python, SQL, PyTorch"
-          },
-          {
-            "icon": "stack",
-            "text": "Aussi : TensorFlow"
-          },
-          {
-            "icon": "briefcase",
-            "text": "3 ans d’expérience ou plus"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais, français"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Python, SQL, PyTorch"
-          },
-          {
-            "icon": "stack",
-            "text": "أيضا: TensorFlow"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 3+"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية، الفرنسية"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Information Technology and Services",
-        "Data",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-scientist-part-time-french-english-france-496534",
-      "postedAt": "2026-12-23T08:20:20Z"
-    },
-    {
-      "id": "arbeitnow:remote-data-engineer-part-time-french-english-france-318872",
-      "title": "Data Engineer (Part-Time | French & English)",
-      "company": "Intetics 2",
-      "location": "Remote (France)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": null,
-      "level": "mid",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: SQL, Python"
-          },
-          {
-            "icon": "briefcase",
-            "text": "3+ years of experience"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English, French"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : SQL, Python"
-          },
-          {
-            "icon": "briefcase",
-            "text": "3 ans d’expérience ou plus"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais, français"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: SQL, Python"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 3+"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية، الفرنسية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Information Technology and Services",
-        "Data",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-engineer-part-time-french-english-france-318872",
-      "postedAt": "2026-12-23T08:20:20Z"
-    },
-    {
-      "id": "arbeitnow:remote-data-architect-part-time-french-english-france-190494",
-      "title": "Data Architect (Part-Time | French & English)",
-      "company": "Intetics 2",
-      "location": "Remote (France)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": null,
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "translate",
-            "text": "Languages: English, French"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "translate",
-            "text": "Langues : anglais, français"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية، الفرنسية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Information Technology and Services",
-        "Data",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-architect-part-time-french-english-france-190494",
-      "postedAt": "2026-12-23T08:20:20Z"
-    },
-    {
-      "id": "arbeitnow:remote-software-test-engineer-bern-20092",
-      "title": "Software Test Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Experienced, fulltime permanent",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Azure"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: German"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Azure"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : allemand"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Azure"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الألمانية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Software Engineering",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-20092",
-      "postedAt": "2026-12-23T06:31:34Z"
-    },
-    {
-      "id": "arbeitnow:remote-senior-backend-engineer-go-berlin-339380",
-      "title": "Senior Backend Engineer (Go) (m/w/d)",
-      "company": "Recare Deutschland GmbH",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Experienced, fulltime permanent",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Go, PostgreSQL"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: German"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Go, PostgreSQL"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : allemand"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Go, PostgreSQL"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الألمانية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Engineering",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-backend-engineer-go-berlin-339380",
-      "postedAt": "2026-12-23T03:31:45Z"
-    },
-    {
-      "id": "arbeitnow:remote-senior-data-engineer-berlin-482925",
-      "title": "Senior Data Engineer (m/f/d)",
-      "company": "Recare Deutschland GmbH",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Experienced, fulltime permanent",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: AWS, Kubernetes, PostgreSQL"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: Python, SQL"
           },
           {
             "icon": "translate",
@@ -600,11 +110,11 @@
         "fr": [
           {
             "icon": "code",
-            "text": "Stack : AWS, Kubernetes, PostgreSQL"
+            "text": "Stack : Docker, Python, Azure"
           },
           {
-            "icon": "stack",
-            "text": "Aussi : Python, SQL"
+            "icon": "briefcase",
+            "text": "3 ans d’expérience ou plus"
           },
           {
             "icon": "translate",
@@ -618,11 +128,11 @@
         "ar": [
           {
             "icon": "code",
-            "text": "التقنيات: AWS, Kubernetes, PostgreSQL"
+            "text": "التقنيات: Docker, Python, Azure"
           },
           {
-            "icon": "stack",
-            "text": "أيضا: Python, SQL"
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 3+"
           },
           {
             "icon": "translate",
@@ -636,29 +146,30 @@
       },
       "summaryBy": "rules",
       "tags": [
-        "Product",
+        "Information Technology and Services",
+        "Banking",
         "Remote"
       ],
       "source": "arbeitnow",
       "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-data-engineer-berlin-482925",
-      "postedAt": "2026-12-23T03:31:45Z"
+      "url": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-test-automation-engineer-with-devops-skills-germany-91275",
+      "postedAt": "2026-12-24T03:20:14Z"
     },
     {
-      "id": "arbeitnow:remote-technical-support-engineer-apac-79152",
-      "title": "Technical Support Engineer (APAC)",
-      "company": "Lovable",
+      "id": "arbeitnow:remote-staff-product-designer-ai-models-304375",
+      "title": "Staff Product Designer, AI Models",
+      "company": "gitlab",
       "location": "Remote",
       "region": "remote",
       "workMode": "remote",
-      "contract": "Full Time",
-      "level": "mid",
+      "contract": null,
+      "level": "senior",
       "salary": null,
       "summary": {
         "en": [
           {
-            "icon": "briefcase",
-            "text": "3+ years of experience"
+            "icon": "code",
+            "text": "Stack: Figma"
           },
           {
             "icon": "translate",
@@ -671,8 +182,8 @@
         ],
         "fr": [
           {
-            "icon": "briefcase",
-            "text": "3 ans d’expérience ou plus"
+            "icon": "code",
+            "text": "Stack : Figma"
           },
           {
             "icon": "translate",
@@ -685,8 +196,8 @@
         ],
         "ar": [
           {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 3+"
+            "icon": "code",
+            "text": "التقنيات: Figma"
           },
           {
             "icon": "translate",
@@ -700,12 +211,240 @@
       },
       "summaryBy": "rules",
       "tags": [
-        "Customer Experience"
+        "Product Design"
       ],
       "source": "arbeitnow",
       "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/lovable/remote-technical-support-engineer-apac-79152",
-      "postedAt": "2026-12-23T00:40:13Z"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-product-designer-ai-models-304375",
+      "postedAt": "2026-12-24T00:55:26Z"
+    },
+    {
+      "id": "arbeitnow:remote-staff-product-designer-ai-automations-and-events-190417",
+      "title": "Staff Product Designer, AI Automations and Events",
+      "company": "gitlab",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": null,
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Figma"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Figma"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Figma"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Product Design"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-product-designer-ai-automations-and-events-190417",
+      "postedAt": "2026-12-24T00:55:26Z"
+    },
+    {
+      "id": "arbeitnow:remote-staff-backend-engineer-go-async-137904",
+      "title": "Staff Backend Engineer (Go), Async",
+      "company": "gitlab",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": null,
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Architecture Engineering"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-backend-engineer-go-async-137904",
+      "postedAt": "2026-12-24T00:55:26Z"
+    },
+    {
+      "id": "arbeitnow:remote-staff-ai-software-engineer-318607",
+      "title": "Staff AI Software Engineer",
+      "company": "Matchmatch",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full Time",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: TypeScript, Go, Python"
+          },
+          {
+            "icon": "briefcase",
+            "text": "7+ years of experience"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : TypeScript, Go, Python"
+          },
+          {
+            "icon": "briefcase",
+            "text": "7 ans d’expérience ou plus"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: TypeScript, Go, Python"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 7+"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Software Development"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/matchmatch/remote-staff-ai-software-engineer-318607",
+      "postedAt": "2026-12-24T00:40:11Z"
+    },
+    {
+      "id": "jobicy:170985",
+      "title": "Solutions Engineer",
+      "company": "Amplemarket",
+      "location": "Remote (Europe, USA)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full-Time",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "briefcase",
+            "text": "5+ years of experience"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "briefcase",
+            "text": "5 ans d’expérience ou plus"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 5+"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Sales"
+      ],
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/170985-solutions-engineer-8",
+      "postedAt": "2026-12-23T23:46:14Z"
     },
     {
       "id": "keejob:251229",
@@ -782,7 +521,7 @@
       "source": "keejob",
       "sourceName": "Keejob",
       "url": "https://www.keejob.com/offres-emploi/251229/designer-ux-hf/",
-      "postedAt": "2026-12-22T23:00:00Z"
+      "postedAt": "2026-12-23T23:00:00Z"
     },
     {
       "id": "keejob:251228",
@@ -858,7 +597,996 @@
       "source": "keejob",
       "sourceName": "Keejob",
       "url": "https://www.keejob.com/offres-emploi/251228/designer-ui-hf/",
-      "postedAt": "2026-12-22T23:00:00Z"
+      "postedAt": "2026-12-23T23:00:00Z"
+    },
+    {
+      "id": "keejob:250318",
+      "title": "Ingénieur Support IT (Oil&Gas)",
+      "company": "PARTNER RECRUITMENT",
+      "location": "Tunis, Tunisia",
+      "region": "tunisia",
+      "workMode": "onsite",
+      "contract": "CDI",
+      "level": "mid",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: SQL"
+          },
+          {
+            "icon": "briefcase",
+            "text": "2+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, French"
+          },
+          {
+            "icon": "location",
+            "text": "On-site job"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : SQL"
+          },
+          {
+            "icon": "briefcase",
+            "text": "2 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, français"
+          },
+          {
+            "icon": "location",
+            "text": "Poste sur site"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: SQL"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 2+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الفرنسية"
+          },
+          {
+            "icon": "location",
+            "text": "العمل في المقر"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Chef De Projet Informatique",
+        "Consultant Spécialisé En Sécurité Des Réseaux Et Systèmes",
+        "Directeur Du Service Informatique (Dsi)"
+      ],
+      "source": "keejob",
+      "sourceName": "Keejob",
+      "url": "https://www.keejob.com/offres-emploi/250318/ing%C3%A9nieur-support-it-oilgas/",
+      "postedAt": "2026-12-23T23:00:00Z"
+    },
+    {
+      "id": "arbeitnow:remote-data-privacy-compliance-specialist-amsterdam-rotterdam-394144",
+      "title": "Data Privacy Compliance Specialist",
+      "company": "DeepHealth",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Mid, fulltime permanent",
+      "level": "mid",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "briefcase",
+            "text": "2+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "briefcase",
+            "text": "2 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 2+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Quality",
+        "Regulatory",
+        "and Compliance",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/deephealth/remote-data-privacy-compliance-specialist-amsterdam-rotterdam-394144",
+      "postedAt": "2026-12-23T21:31:53Z"
+    },
+    {
+      "id": "arbeitnow:remote-ai-engineer-berlin-184216",
+      "title": "AI Engineer (m/w/d)",
+      "company": "Natuvion GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, fulltime permanent",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Python"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Python"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Python"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Product Development",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-ai-engineer-berlin-184216",
+      "postedAt": "2026-12-23T21:31:49Z"
+    },
+    {
+      "id": "arbeitnow:senior-product-engineer-ai-remote-berlin-59075",
+      "title": "(Senior) Product Engineer – AI (m/f/d) – Remote",
+      "company": "MAIA",
+      "location": "Remote (Berlin)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: TypeScript, Python"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : TypeScript, Python"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: TypeScript, Python"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-product-engineer-ai-remote-berlin-59075",
+      "postedAt": "2026-12-23T20:00:45Z"
+    },
+    {
+      "id": "arbeitnow:senior-software-engineer-ai-remote-berlin-3009",
+      "title": "(Senior) Software Engineer – AI (m/f/d) – Remote",
+      "company": "MAIA",
+      "location": "Remote (Berlin)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: TypeScript, Python"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : TypeScript, Python"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: TypeScript, Python"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-software-engineer-ai-remote-berlin-3009",
+      "postedAt": "2026-12-23T20:00:45Z"
+    },
+    {
+      "id": "arbeitnow:senior-ai-engineer-remote-berlin-29246",
+      "title": "(Senior) AI Engineer (m/f/d) – Remote",
+      "company": "MAIA",
+      "location": "Remote (Berlin)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: TypeScript, Python"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : TypeScript, Python"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: TypeScript, Python"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Data Scientist"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-ai-engineer-remote-berlin-29246",
+      "postedAt": "2026-12-23T20:00:45Z"
+    },
+    {
+      "id": "arbeitnow:remote-ai-cad-cam-iot-engineer-tinkerer-cnc-junior-mid-senior-zurich-481963",
+      "title": "AI  CAD CAM  IoT Engineer / Tinkerer CNC - Junior/Mid/Senior",
+      "company": "Imnoo AG",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Entry, fulltime permanent",
+      "level": "junior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Python, C#, Node.js"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: Docker"
+          },
+          {
+            "icon": "briefcase",
+            "text": "10+ years of experience"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Python, C#, Node.js"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : Docker"
+          },
+          {
+            "icon": "briefcase",
+            "text": "10 ans d’expérience ou plus"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Python, C#, Node.js"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: Docker"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 10+"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Software Department",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/remote-ai-cad-cam-iot-engineer-tinkerer-cnc-junior-mid-senior-zurich-481963",
+      "postedAt": "2026-12-23T18:31:30Z"
+    },
+    {
+      "id": "arbeitnow:machine-learning-computer-graphics-engineer-remote-part-full-time-junior-mid-senior-zurich-425299",
+      "title": "Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior",
+      "company": "Imnoo AG",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Entry, fulltime permanent",
+      "level": "junior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: PyTorch, Python, C#"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: Docker, AWS, Azure"
+          },
+          {
+            "icon": "briefcase",
+            "text": "10+ years of experience"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : PyTorch, Python, C#"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : Docker, AWS, Azure"
+          },
+          {
+            "icon": "briefcase",
+            "text": "10 ans d’expérience ou plus"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: PyTorch, Python, C#"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: Docker, AWS, Azure"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 10+"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Software Department",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/machine-learning-computer-graphics-engineer-remote-part-full-time-junior-mid-senior-zurich-425299",
+      "postedAt": "2026-12-23T18:31:30Z"
+    },
+    {
+      "id": "arbeitnow:data-annotation-contributor-eea-based-berlin-204071",
+      "title": "Data Annotation Contributor - EEA Based",
+      "company": "Lightly AG",
+      "location": "Remote (Berlin)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Freelancer / independent contractor, freelance, professional / experienced",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Data Processing",
+        "Data Engineer"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/lightly-ag/data-annotation-contributor-eea-based-berlin-204071",
+      "postedAt": "2026-12-23T16:30:44Z"
+    },
+    {
+      "id": "arbeitnow:lead-software-engineer-platform-karlsruhe-116800",
+      "title": "Lead Software Engineer, Platform (m/f/d)",
+      "company": "RhymeQ Technologies GmbH",
+      "location": "Remote (Berlin)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Permanent employment, professional / experienced",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Python, Kubernetes, AWS"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: TypeScript"
+          },
+          {
+            "icon": "briefcase",
+            "text": "10+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Python, Kubernetes, AWS"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : TypeScript"
+          },
+          {
+            "icon": "briefcase",
+            "text": "10 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Python, Kubernetes, AWS"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: TypeScript"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 10+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/rhymeq-technologies-gmbh/lead-software-engineer-platform-karlsruhe-116800",
+      "postedAt": "2026-12-23T16:17:22Z"
+    },
+    {
+      "id": "arbeitnow:remote-data-analytics-engineer-bonn-345441",
+      "title": "Data Analytics Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, freelance",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Python, PostgreSQL, Kubernetes"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Python, PostgreSQL, Kubernetes"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Python, PostgreSQL, Kubernetes"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-345441",
+      "postedAt": "2026-12-23T12:31:53Z"
+    },
+    {
+      "id": "arbeitnow:remote-senior-gca-infrastructure-engineer-bonn-385201",
+      "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, freelance",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Kubernetes, Python, Terraform"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Kubernetes, Python, Terraform"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Kubernetes, Python, Terraform"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-385201",
+      "postedAt": "2026-12-23T12:31:53Z"
+    },
+    {
+      "id": "arbeitnow:remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347",
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, freelance",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Kubernetes, Go, Python"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Kubernetes, Go, Python"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Kubernetes, Go, Python"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347",
+      "postedAt": "2026-12-23T12:31:53Z"
+    },
+    {
+      "id": "arbeitnow:data-engineer-azure-databricks-data-lakehouse-zurich-448388",
+      "title": "Data Engineer – Azure Databricks / Data Lakehouse",
+      "company": "Coopers Group AG",
+      "location": "Remote (Zürich)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Befristeter arbeitsvertrag, contract, berufserfahren",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Azure, Python"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Azure, Python"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Azure, Python"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Data Processing",
+        "Data Engineer"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/data-engineer-azure-databricks-data-lakehouse-zurich-448388",
+      "postedAt": "2026-12-23T11:00:41Z"
+    },
+    {
+      "id": "arbeitnow:remote-software-test-engineer-bern-20092",
+      "title": "Software Test Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, fulltime permanent",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Azure"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Azure"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Azure"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Software Engineering",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-20092",
+      "postedAt": "2026-12-23T06:31:34Z"
     },
     {
       "id": "keejob:250829",
@@ -987,404 +1715,26 @@
       "postedAt": "2026-12-22T23:00:00Z"
     },
     {
-      "id": "keejob:250318",
-      "title": "Ingénieur Support IT (Oil&Gas)",
-      "company": "PARTNER RECRUITMENT",
-      "location": "Tunis, Tunisia",
-      "region": "tunisia",
-      "workMode": "onsite",
-      "contract": "CDI",
-      "level": "mid",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: SQL"
-          },
-          {
-            "icon": "briefcase",
-            "text": "2+ years of experience"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English, French"
-          },
-          {
-            "icon": "location",
-            "text": "On-site job"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : SQL"
-          },
-          {
-            "icon": "briefcase",
-            "text": "2 ans d’expérience ou plus"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais, français"
-          },
-          {
-            "icon": "location",
-            "text": "Poste sur site"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: SQL"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 2+"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية، الفرنسية"
-          },
-          {
-            "icon": "location",
-            "text": "العمل في المقر"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Chef De Projet Informatique",
-        "Consultant Spécialisé En Sécurité Des Réseaux Et Systèmes",
-        "Directeur Du Service Informatique (Dsi)"
-      ],
-      "source": "keejob",
-      "sourceName": "Keejob",
-      "url": "https://www.keejob.com/offres-emploi/250318/ing%C3%A9nieur-support-it-oilgas/",
-      "postedAt": "2026-12-22T23:00:00Z"
-    },
-    {
-      "id": "arbeitnow:ai-research-engineer-agentic-reinforcement-learning-100-remote-worldwide-united-kindom-200582",
-      "title": "AI Research Engineer (Agentic Reinforcement Learning) - 100% Remote Worldwide",
-      "company": "Tether Operations Limited",
-      "location": "Remote",
+      "id": "remoteok:1139413",
+      "title": "Solutions Architect - Israel",
+      "company": "ClickHouse",
+      "location": "Remote (EMEA)",
       "region": "remote",
       "workMode": "remote",
-      "contract": "Experienced, fulltime permanent",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: PyTorch"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : PyTorch"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: PyTorch"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Engineering",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-agentic-reinforcement-learning-100-remote-worldwide-united-kindom-200582",
-      "postedAt": "2026-12-22T21:31:33Z"
-    },
-    {
-      "id": "arbeitnow:senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197",
-      "title": "Senior Data Engineer - Modern Data Platform & AI (all genders) | Berlin, hybrid or remote",
-      "company": "Aroundhome",
-      "location": "Remote (Berlin)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Permanent employment, professional / experienced",
+      "contract": null,
       "level": "senior",
       "salary": null,
       "summary": {
         "en": [
           {
             "icon": "code",
-            "text": "Stack: SQL, Python, AWS"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: Terraform"
-          },
-          {
-            "icon": "briefcase",
-            "text": "10+ years of experience"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : SQL, Python, AWS"
-          },
-          {
-            "icon": "stack",
-            "text": "Aussi : Terraform"
-          },
-          {
-            "icon": "briefcase",
-            "text": "10 ans d’expérience ou plus"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: SQL, Python, AWS"
-          },
-          {
-            "icon": "stack",
-            "text": "أيضا: Terraform"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 10+"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Remote",
-        "Data Processing",
-        "Data Engineer"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/aroundhome/senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197",
-      "postedAt": "2026-12-22T20:17:23Z"
-    },
-    {
-      "id": "arbeitnow:remote-senior-network-engineer-bonn-425082",
-      "title": "Senior Network Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Experienced, freelance",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Kubernetes"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Kubernetes"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Kubernetes"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-425082",
-      "postedAt": "2026-12-22T18:31:32Z"
-    },
-    {
-      "id": "arbeitnow:remote-cloud-platform-engineer-betrieb-bonn-486301",
-      "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Experienced, freelance",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Python"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Python"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Python"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-486301",
-      "postedAt": "2026-12-22T18:31:32Z"
-    },
-    {
-      "id": "arbeitnow:remote-senior-cloud-software-engineer-bonn-218839",
-      "title": "Senior Cloud Software Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Experienced, freelance",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "translate",
-            "text": "Languages: English, German"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "translate",
-            "text": "Langues : anglais, allemand"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية، الألمانية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-218839",
-      "postedAt": "2026-12-22T18:31:32Z"
-    },
-    {
-      "id": "arbeitnow:remote-senior-data-scientist-research-eu-uk-berlin-431349",
-      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
-      "company": "Makersite GmbH",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Experienced, fulltime permanent",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Python, PyTorch"
+            "text": "Stack: AWS, GCP, Azure"
           },
           {
             "icon": "briefcase",
             "text": "7+ years of experience"
           },
           {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
             "icon": "location",
             "text": "Fully remote"
           }
@@ -1392,17 +1742,13 @@
         "fr": [
           {
             "icon": "code",
-            "text": "Stack : Python, PyTorch"
+            "text": "Stack : AWS, GCP, Azure"
           },
           {
             "icon": "briefcase",
             "text": "7 ans d’expérience ou plus"
           },
           {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
             "icon": "location",
             "text": "100 % télétravail"
           }
@@ -1410,17 +1756,13 @@
         "ar": [
           {
             "icon": "code",
-            "text": "التقنيات: Python, PyTorch"
+            "text": "التقنيات: AWS, GCP, Azure"
           },
           {
             "icon": "briefcase",
             "text": "سنوات الخبرة: 7+"
           },
           {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          },
-          {
             "icon": "location",
             "text": "عن بعد بالكامل"
           }
@@ -1428,513 +1770,12 @@
       },
       "summaryBy": "rules",
       "tags": [
-        "Technology",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-431349",
-      "postedAt": "2026-12-22T18:31:30Z"
-    },
-    {
-      "id": "arbeitnow:senior-product-engineer-berlin-374719",
-      "title": "Senior Product Engineer",
-      "company": "sustaind GmbH",
-      "location": "Remote (Berlin)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: React, TypeScript, PostgreSQL"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: AWS, Terraform, Kubernetes"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English, German"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : React, TypeScript, PostgreSQL"
-          },
-          {
-            "icon": "stack",
-            "text": "Aussi : AWS, Terraform, Kubernetes"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais, allemand"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: React, TypeScript, PostgreSQL"
-          },
-          {
-            "icon": "stack",
-            "text": "أيضا: AWS, Terraform, Kubernetes"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية، الألمانية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Remote",
-        "Software Development"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-product-engineer-berlin-374719",
-      "postedAt": "2026-12-22T14:30:36Z"
-    },
-    {
-      "id": "arbeitnow:senior-devops-engineer-berlin-487024",
-      "title": "Senior DevOps Engineer",
-      "company": "sustaind GmbH",
-      "location": "Remote (Berlin)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: AWS, Terraform, Kubernetes"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: TypeScript, PostgreSQL"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English, German"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : AWS, Terraform, Kubernetes"
-          },
-          {
-            "icon": "stack",
-            "text": "Aussi : TypeScript, PostgreSQL"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais, allemand"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: AWS, Terraform, Kubernetes"
-          },
-          {
-            "icon": "stack",
-            "text": "أيضا: TypeScript, PostgreSQL"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية، الألمانية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Remote",
-        "System and Network Administration"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-devops-engineer-berlin-487024",
-      "postedAt": "2026-12-22T14:30:35Z"
-    },
-    {
-      "id": "arbeitnow:remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
-      "title": "Senior Test Automation Engineer (Playwright & AI Driven Testing)",
-      "company": "Itility B.V.",
-      "location": "Remote (Werken op afstand)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Mid, fulltime fixed term",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: TypeScript, Python, Azure"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : TypeScript, Python, Azure"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: TypeScript, Python, Azure"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Software",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
-      "postedAt": "2026-12-22T12:51:41Z"
-    },
-    {
-      "id": "arbeitnow:senior-datenbank-spezialist-business-data-engineer-analyst-22194-80-100-winterthur-326240",
-      "title": "Senior Datenbank-Spezialist / Business Data Engineer & Analyst (22194 / 80–100%)",
-      "company": "IQ Plus AG",
-      "location": "Remote (Winterthur)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: SQL, Python"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : SQL, Python"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: SQL, Python"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Remote",
-        "Database Administration"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-datenbank-spezialist-business-data-engineer-analyst-22194-80-100-winterthur-326240",
-      "postedAt": "2026-12-22T09:31:11Z"
-    },
-    {
-      "id": "arbeitnow:remote-1270-devsecops-engineer-english-and-french-france-189347",
-      "title": "1270 | DevSecOps Engineer (English and French)",
-      "company": "Intetics 2",
-      "location": "Remote (France)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": null,
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "translate",
-            "text": "Languages: English, French"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "translate",
-            "text": "Langues : anglais, français"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية، الفرنسية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Information Technology and Services",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-1270-devsecops-engineer-english-and-french-france-189347",
-      "postedAt": "2026-12-22T02:20:08Z"
-    },
-    {
-      "id": "remoteok:1139392",
-      "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
-      "company": "GitLab",
-      "location": "Remote (Europe)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": null,
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Ruby on Rails, PostgreSQL, Kubernetes"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: Terraform"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Ruby on Rails, PostgreSQL, Kubernetes"
-          },
-          {
-            "icon": "stack",
-            "text": "Aussi : Terraform"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Ruby on Rails, PostgreSQL, Kubernetes"
-          },
-          {
-            "icon": "stack",
-            "text": "أيضا: Terraform"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "devops"
+        "customer support"
       ],
       "source": "remoteok",
       "sourceName": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392",
-      "postedAt": "2026-12-22T01:20:07Z"
-    },
-    {
-      "id": "arbeitnow:professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
-      "title": "Professional ICT Test Engineer / BizDevOps Engineer (22191 / 80–100%)",
-      "company": "IQ Plus AG",
-      "location": "Remote (Winterthur)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Remote",
-        "Quality Assurance",
-        "Inspection"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
-      "postedAt": "2026-12-21T18:30:57Z"
-    },
-    {
-      "id": "arbeitnow:senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751",
-      "title": "Senior Applikations-Entwickler / Business Data Analyst & DevOps (22192 / 80–100%)",
-      "company": "IQ Plus AG",
-      "location": "Remote (Winterthur)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: SQL"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : SQL"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: SQL"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Remote",
-        "Data Scientist"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751",
-      "postedAt": "2026-12-21T18:30:57Z"
+      "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-israel-clickhouse-1139413",
+      "postedAt": "2026-12-22T15:40:21Z"
     },
     {
       "id": "keejob:251202",
