@@ -1,8 +1,622 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T10:45:40Z",
-  "count": 25,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T10:51:29Z",
+  "count": 29,
   "jobs": [
+    {
+      "id": "arbeitnow:remote-developer-advocate-france-350338",
+      "title": "Developer Advocate (France)",
+      "company": "Adapty.io",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full Time",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "translate",
+            "text": "Languages: English, French"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, français"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الفرنسية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Adapty"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/adaptyio/remote-developer-advocate-france-350338",
+      "postedAt": "2026-12-27T03:40:13Z"
+    },
+    {
+      "id": "arbeitnow:remote-senior-data-scientist-research-eu-uk-berlin-244525",
+      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
+      "company": "Makersite GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, fulltime permanent",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Python, PyTorch"
+          },
+          {
+            "icon": "briefcase",
+            "text": "7+ years of experience"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Python, PyTorch"
+          },
+          {
+            "icon": "briefcase",
+            "text": "7 ans d’expérience ou plus"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Python, PyTorch"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 7+"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Technology",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-244525",
+      "postedAt": "2026-12-27T00:51:46Z"
+    },
+    {
+      "id": "arbeitnow:remote-senior-network-engineer-bonn-313227",
+      "title": "Senior Network Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, freelance",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Kubernetes"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Kubernetes"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Kubernetes"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-313227",
+      "postedAt": "2026-12-27T00:51:44Z"
+    },
+    {
+      "id": "arbeitnow:remote-cloud-platform-engineer-betrieb-bonn-395908",
+      "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, freelance",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Python"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Python"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Python"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-395908",
+      "postedAt": "2026-12-27T00:51:44Z"
+    },
+    {
+      "id": "arbeitnow:remote-senior-cloud-software-engineer-bonn-115614",
+      "title": "Senior Cloud Software Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, freelance",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-115614",
+      "postedAt": "2026-12-27T00:51:44Z"
+    },
+    {
+      "id": "jobicy:172022",
+      "title": "Freelance - Data Annotation Specialist All Languages (100% Remote within Europe)",
+      "company": "Docplanner",
+      "location": "Remote (Europe)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Contract",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "translate",
+            "text": "Languages: English, Spanish"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, espagnol"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الإسبانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/172022-freelance-data-annotation-specialist-all-languages-100-remote-within-europe",
+      "postedAt": "2026-12-27T00:37:45Z"
+    },
+    {
+      "id": "keejob:251229",
+      "title": "Designer UX (H/F)",
+      "company": "ECG ASSURANCES",
+      "location": "Tunis, Tunisia",
+      "region": "tunisia",
+      "workMode": "onsite",
+      "contract": "CDI",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Figma"
+          },
+          {
+            "icon": "briefcase",
+            "text": "5+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: French"
+          },
+          {
+            "icon": "location",
+            "text": "On-site job"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Figma"
+          },
+          {
+            "icon": "briefcase",
+            "text": "5 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : français"
+          },
+          {
+            "icon": "location",
+            "text": "Poste sur site"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Figma"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 5+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الفرنسية"
+          },
+          {
+            "icon": "location",
+            "text": "العمل في المقر"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Designer produit",
+        "Infographiste",
+        "Webmaster"
+      ],
+      "source": "keejob",
+      "sourceName": "Keejob",
+      "url": "https://www.keejob.com/offres-emploi/251229/designer-ux-hf/",
+      "postedAt": "2026-12-26T23:00:00Z"
+    },
+    {
+      "id": "keejob:251228",
+      "title": "Designer UI (H/F)",
+      "company": "ECG ASSURANCES",
+      "location": "Tunis, Tunisia",
+      "region": "tunisia",
+      "workMode": "onsite",
+      "contract": "CDI",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Figma"
+          },
+          {
+            "icon": "briefcase",
+            "text": "5+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: French"
+          },
+          {
+            "icon": "location",
+            "text": "On-site job"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Figma"
+          },
+          {
+            "icon": "briefcase",
+            "text": "5 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : français"
+          },
+          {
+            "icon": "location",
+            "text": "Poste sur site"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Figma"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 5+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الفرنسية"
+          },
+          {
+            "icon": "location",
+            "text": "العمل في المقر"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Directeur Artistique",
+        "Infographiste"
+      ],
+      "source": "keejob",
+      "sourceName": "Keejob",
+      "url": "https://www.keejob.com/offres-emploi/251228/designer-ui-hf/",
+      "postedAt": "2026-12-26T23:00:00Z"
+    },
+    {
+      "id": "arbeitnow:remote-software-engineer-operations-research-212898",
+      "title": "Software Engineer, Operations Research",
+      "company": "Circuithub",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full Time",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Python, SQL, PostgreSQL"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Python, SQL, PostgreSQL"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Python, SQL, PostgreSQL"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
+      "postedAt": "2026-12-26T21:40:12Z"
+    },
+    {
+      "id": "arbeitnow:remote-technical-solution-architect-distributed-ledger-regulated-financial-services-london-196857",
+      "title": "Technical & Solution Architect (Distributed Ledger / Regulated Financial Services)",
+      "company": "Delta Capita",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, fulltime permanent",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "MACH",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/delta-capita/remote-technical-solution-architect-distributed-ledger-regulated-financial-services-london-196857",
+      "postedAt": "2026-12-26T18:31:40Z"
+    },
     {
       "id": "arbeitnow:remote-senior-python-backend-engineer-berlin-427375",
       "title": "Senior Python Backend Engineer (m/f/x)",
@@ -93,7 +707,7 @@
         "en": [
           {
             "icon": "translate",
-            "text": "Languages: German"
+            "text": "Languages: English, German"
           },
           {
             "icon": "location",
@@ -103,7 +717,7 @@
         "fr": [
           {
             "icon": "translate",
-            "text": "Langues : allemand"
+            "text": "Langues : anglais, allemand"
           },
           {
             "icon": "location",
@@ -113,7 +727,7 @@
         "ar": [
           {
             "icon": "translate",
-            "text": "اللغات: الألمانية"
+            "text": "اللغات: الإنجليزية، الألمانية"
           },
           {
             "icon": "location",
@@ -196,120 +810,6 @@
       "postedAt": "2026-12-26T06:51:58Z"
     },
     {
-      "id": "jobicy:171754",
-      "title": "Solutions Architect, Onchain Compliance - EMEA",
-      "company": "TRM Labs",
-      "location": "Remote (EMEA)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Full-Time",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Python, JavaScript, TypeScript"
-          },
-          {
-            "icon": "briefcase",
-            "text": "5+ years of experience"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Python, JavaScript, TypeScript"
-          },
-          {
-            "icon": "briefcase",
-            "text": "5 ans d’expérience ou plus"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Python, JavaScript, TypeScript"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 5+"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Sales"
-      ],
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/171754-solutions-architect-onchain-compliance-emea-2",
-      "postedAt": "2026-12-26T06:21:09Z"
-    },
-    {
-      "id": "jobicy:171749",
-      "title": "Contract Senior Software Engineer, Firefox",
-      "company": "Mozilla",
-      "location": "Remote (France)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Contract",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: JavaScript"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : JavaScript"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: JavaScript"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/171749-contract-senior-software-engineer-firefox-2",
-      "postedAt": "2026-12-26T05:21:15Z"
-    },
-    {
       "id": "arbeitnow:remote-ai-process-forward-deployed-engineer-62163",
       "title": "AI Process Forward Deployed Engineer",
       "company": "Camunda",
@@ -361,13 +861,13 @@
       "postedAt": "2026-12-26T03:40:20Z"
     },
     {
-      "id": "jobicy:171695",
+      "id": "arbeitnow:remote-sr-data-platform-engineer-440338",
       "title": "Sr Data Platform Engineer",
-      "company": "Dataiku",
-      "location": "Remote (France, Spain, UK)",
+      "company": "dataiku",
+      "location": "Remote",
       "region": "remote",
       "workMode": "remote",
-      "contract": "Full-Time",
+      "contract": null,
       "level": "senior",
       "salary": null,
       "summary": {
@@ -379,6 +879,10 @@
           {
             "icon": "briefcase",
             "text": "5+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
           },
           {
             "icon": "location",
@@ -395,6 +899,10 @@
             "text": "5 ans d’expérience ou plus"
           },
           {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
             "icon": "location",
             "text": "100 % télétravail"
           }
@@ -409,6 +917,10 @@
             "text": "سنوات الخبرة: 5+"
           },
           {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
             "icon": "location",
             "text": "عن بعد بالكامل"
           }
@@ -416,165 +928,142 @@
       },
       "summaryBy": "rules",
       "tags": [
-        "Data Science & Analytics"
+        "Enterprise Data & Analytics"
       ],
-      "source": "jobicy",
-      "sourceName": "Jobicy",
-      "url": "https://jobicy.com/jobs/171695-sr-data-platform-engineer-2",
-      "postedAt": "2026-12-26T01:30:23Z"
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/dataiku/remote-sr-data-platform-engineer-440338",
+      "postedAt": "2026-12-26T00:55:25Z"
     },
     {
-      "id": "keejob:251229",
-      "title": "Designer UX (H/F)",
-      "company": "ECG ASSURANCES",
-      "location": "Tunis, Tunisia",
-      "region": "tunisia",
-      "workMode": "onsite",
-      "contract": "CDI",
+      "id": "remoteok:1139531",
+      "title": "Staff Machine Learning Scientist (R14406)",
+      "company": "Oportun",
+      "location": "Remote (Worldwide)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": null,
       "level": "senior",
       "salary": null,
       "summary": {
         "en": [
           {
-            "icon": "code",
-            "text": "Stack: Figma"
-          },
-          {
             "icon": "briefcase",
-            "text": "5+ years of experience"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: French"
+            "text": "12+ years of experience"
           },
           {
             "icon": "location",
-            "text": "On-site job"
+            "text": "Fully remote"
           }
         ],
         "fr": [
           {
-            "icon": "code",
-            "text": "Stack : Figma"
-          },
-          {
             "icon": "briefcase",
-            "text": "5 ans d’expérience ou plus"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : français"
+            "text": "12 ans d’expérience ou plus"
           },
           {
             "icon": "location",
-            "text": "Poste sur site"
+            "text": "100 % télétravail"
           }
         ],
         "ar": [
           {
-            "icon": "code",
-            "text": "التقنيات: Figma"
-          },
-          {
             "icon": "briefcase",
-            "text": "سنوات الخبرة: 5+"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الفرنسية"
+            "text": "سنوات الخبرة: 12+"
           },
           {
             "icon": "location",
-            "text": "العمل في المقر"
+            "text": "عن بعد بالكامل"
           }
         ]
       },
       "summaryBy": "rules",
       "tags": [
-        "Designer produit",
-        "Infographiste",
-        "Webmaster"
+        "product"
       ],
-      "source": "keejob",
-      "sourceName": "Keejob",
-      "url": "https://www.keejob.com/offres-emploi/251229/designer-ux-hf/",
-      "postedAt": "2026-12-25T23:00:00Z"
+      "source": "remoteok",
+      "sourceName": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531",
+      "postedAt": "2026-12-26T00:00:21Z"
     },
     {
-      "id": "keejob:251228",
-      "title": "Designer UI (H/F)",
-      "company": "ECG ASSURANCES",
-      "location": "Tunis, Tunisia",
-      "region": "tunisia",
-      "workMode": "onsite",
-      "contract": "CDI",
-      "level": "senior",
+      "id": "remoteok:1139530",
+      "title": "Full Stack Software Engineer",
+      "company": "SkyCell AG",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": null,
+      "level": null,
       "salary": null,
       "summary": {
         "en": [
           {
             "icon": "code",
-            "text": "Stack: Figma"
+            "text": "Stack: Java, TypeScript, React"
           },
           {
-            "icon": "briefcase",
-            "text": "5+ years of experience"
+            "icon": "stack",
+            "text": "Also: PostgreSQL, SQL, Docker"
           },
           {
             "icon": "translate",
-            "text": "Languages: French"
+            "text": "Languages: English"
           },
           {
             "icon": "location",
-            "text": "On-site job"
+            "text": "Fully remote"
           }
         ],
         "fr": [
           {
             "icon": "code",
-            "text": "Stack : Figma"
+            "text": "Stack : Java, TypeScript, React"
           },
           {
-            "icon": "briefcase",
-            "text": "5 ans d’expérience ou plus"
+            "icon": "stack",
+            "text": "Aussi : PostgreSQL, SQL, Docker"
           },
           {
             "icon": "translate",
-            "text": "Langues : français"
+            "text": "Langues : anglais"
           },
           {
             "icon": "location",
-            "text": "Poste sur site"
+            "text": "100 % télétravail"
           }
         ],
         "ar": [
           {
             "icon": "code",
-            "text": "التقنيات: Figma"
+            "text": "التقنيات: Java, TypeScript, React"
           },
           {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 5+"
+            "icon": "stack",
+            "text": "أيضا: PostgreSQL, SQL, Docker"
           },
           {
             "icon": "translate",
-            "text": "اللغات: الفرنسية"
+            "text": "اللغات: الإنجليزية"
           },
           {
             "icon": "location",
-            "text": "العمل في المقر"
+            "text": "عن بعد بالكامل"
           }
         ]
       },
       "summaryBy": "rules",
       "tags": [
-        "Directeur Artistique",
-        "Infographiste"
+        "full stack",
+        "dev",
+        "design",
+        "react",
+        "front end"
       ],
-      "source": "keejob",
-      "sourceName": "Keejob",
-      "url": "https://www.keejob.com/offres-emploi/251228/designer-ui-hf/",
-      "postedAt": "2026-12-25T23:00:00Z"
+      "source": "remoteok",
+      "sourceName": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+      "postedAt": "2026-12-26T00:00:04Z"
     },
     {
       "id": "arbeitnow:devops-engineer-w-m-remote-134332",
@@ -672,6 +1161,10 @@
             "text": "Also: TensorFlow, Docker, Kubernetes"
           },
           {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
             "icon": "location",
             "text": "Fully remote"
           }
@@ -686,6 +1179,10 @@
             "text": "Aussi : TensorFlow, Docker, Kubernetes"
           },
           {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
             "icon": "location",
             "text": "100 % télétravail"
           }
@@ -698,6 +1195,10 @@
           {
             "icon": "stack",
             "text": "أيضا: TensorFlow, Docker, Kubernetes"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
           },
           {
             "icon": "location",
@@ -733,6 +1234,10 @@
             "text": "Stack: SQL"
           },
           {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
             "icon": "location",
             "text": "Fully remote"
           }
@@ -743,6 +1248,10 @@
             "text": "Stack : SQL"
           },
           {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
             "icon": "location",
             "text": "100 % télétravail"
           }
@@ -751,6 +1260,10 @@
           {
             "icon": "code",
             "text": "التقنيات: SQL"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
           },
           {
             "icon": "location",
@@ -767,69 +1280,6 @@
       "sourceName": "Arbeitnow",
       "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-133997",
       "postedAt": "2026-12-25T15:31:28Z"
-    },
-    {
-      "id": "arbeitnow:remote-senior-software-engineer-database-reliability-175150",
-      "title": "Senior Software Engineer, Database Reliability",
-      "company": "LangChain",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Full Time",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Rust, Kubernetes, Azure"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: PostgreSQL, Python"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Rust, Kubernetes, Azure"
-          },
-          {
-            "icon": "stack",
-            "text": "Aussi : PostgreSQL, Python"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Rust, Kubernetes, Azure"
-          },
-          {
-            "icon": "stack",
-            "text": "أيضا: PostgreSQL, Python"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Engineering"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-reliability-175150",
-      "postedAt": "2026-12-25T09:40:13Z"
     },
     {
       "id": "keejob:251473",
@@ -970,236 +1420,6 @@
       "sourceName": "Keejob",
       "url": "https://www.keejob.com/offres-emploi/251463/d%C3%A9veloppeurse-web-s%C3%A9curit%C3%A9-informatique/",
       "postedAt": "2026-12-24T23:00:00Z"
-    },
-    {
-      "id": "arbeitnow:remote-senior-product-engineer-germany-133291",
-      "title": "Senior Product Engineer (m/f/x)",
-      "company": "Makersite GmbH",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Experienced, fulltime permanent",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Java, Angular"
-          },
-          {
-            "icon": "briefcase",
-            "text": "3+ years of experience"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Java, Angular"
-          },
-          {
-            "icon": "briefcase",
-            "text": "3 ans d’expérience ou plus"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Java, Angular"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 3+"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Product",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-133291",
-      "postedAt": "2026-12-24T21:31:41Z"
-    },
-    {
-      "id": "arbeitnow:remote-platform-devops-sre-engineer-paris-322007",
-      "title": "Platform / DevOps / SRE Engineer",
-      "company": "European Dynamics",
-      "location": "Remote (Paris, France)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Full time, mid-senior",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Azure"
-          },
-          {
-            "icon": "briefcase",
-            "text": "7+ years of experience"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Azure"
-          },
-          {
-            "icon": "briefcase",
-            "text": "7 ans d’expérience ou plus"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Azure"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 7+"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Computer Software",
-        "PRD",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-platform-devops-sre-engineer-paris-322007",
-      "postedAt": "2026-12-24T17:20:04Z"
-    },
-    {
-      "id": "arbeitnow:remote-data-engineer-paris-60367",
-      "title": "Data Engineer",
-      "company": "European Dynamics",
-      "location": "Remote (Paris, France)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Full time, mid-senior",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Azure, Python, SQL"
-          },
-          {
-            "icon": "briefcase",
-            "text": "7+ years of experience"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Azure, Python, SQL"
-          },
-          {
-            "icon": "briefcase",
-            "text": "7 ans d’expérience ou plus"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Azure, Python, SQL"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 7+"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Computer Software",
-        "PRD",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-data-engineer-paris-60367",
-      "postedAt": "2026-12-24T17:20:04Z"
     },
     {
       "id": "keejob:251437",
