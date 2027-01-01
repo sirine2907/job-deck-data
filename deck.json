@@ -1,8 +1,904 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T11:47:39Z",
-  "count": 32,
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T12:00:08Z",
+  "count": 35,
   "jobs": [
+    {
+      "id": "arbeitnow:ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
+      "title": "KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d)",
+      "company": "Rockstardevelopers GmbH",
+      "location": "Remote (Stuttgart)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: TypeScript, Python, Node.js"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: Angular, React, Vue"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English, German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : TypeScript, Python, Node.js"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : Angular, React, Vue"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: TypeScript, Python, Node.js"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: Angular, React, Vue"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
+      "postedAt": "2027-01-01T09:30:59Z"
+    },
+    {
+      "id": "jobicy:174157",
+      "title": "Product Designer, Money",
+      "company": "Consensys",
+      "location": "Remote (EMEA, LATAM +2)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full-Time",
+      "level": null,
+      "salary": {
+        "min": 125000,
+        "max": 195000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: React, React Native"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : React, React Native"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: React, React Native"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Web, UI & UX Design"
+      ],
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/174157-product-designer-money-2",
+      "postedAt": "2027-01-01T07:37:24Z"
+    },
+    {
+      "id": "jobicy:174128",
+      "title": "E-invoicing & EDI Integration Engineer (f/m/d) - with German & English",
+      "company": "ecosio",
+      "location": "Remote (Austria, Croatia +8)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full-Time",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "translate",
+            "text": "Languages: English, French, German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, français, allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الفرنسية، الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Project & Program Management"
+      ],
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/174128-e-invoicing-edi-integration-engineer-f-m-d-with-german-english-2",
+      "postedAt": "2027-01-01T05:20:50Z"
+    },
+    {
+      "id": "arbeitnow:senior-software-engineer-typescript-rust-united-kingdom-79795",
+      "title": "Senior Software Engineer (Typescript / Rust)",
+      "company": "Reactive Markets",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full Time",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: TypeScript, Rust, React"
+          },
+          {
+            "icon": "stack",
+            "text": "Also: JavaScript, Python"
+          },
+          {
+            "icon": "briefcase",
+            "text": "5+ years of experience"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : TypeScript, Rust, React"
+          },
+          {
+            "icon": "stack",
+            "text": "Aussi : JavaScript, Python"
+          },
+          {
+            "icon": "briefcase",
+            "text": "5 ans d’expérience ou plus"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: TypeScript, Rust, React"
+          },
+          {
+            "icon": "stack",
+            "text": "أيضا: JavaScript, Python"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 5+"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Engineering"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/reactive-markets/senior-software-engineer-typescript-rust-united-kingdom-79795",
+      "postedAt": "2027-01-01T03:40:14Z"
+    },
+    {
+      "id": "jobicy:174077",
+      "title": "Senior Software Engineer, Windows/Enterprise",
+      "company": "Mozilla",
+      "location": "Remote (France)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Full-Time",
+      "level": "senior",
+      "salary": {
+        "min": 53250,
+        "max": 71000,
+        "currency": "EUR",
+        "period": "year"
+      },
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: JavaScript"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : JavaScript"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: JavaScript"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "jobicy",
+      "sourceName": "Jobicy",
+      "url": "https://jobicy.com/jobs/174077-senior-software-engineer-windows-enterprise-2",
+      "postedAt": "2027-01-01T01:16:40Z"
+    },
+    {
+      "id": "arbeitnow:remote-data-analytics-engineer-bonn-237718",
+      "title": "Data Analytics Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, freelance",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Python, PostgreSQL, Kubernetes"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Python, PostgreSQL, Kubernetes"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Python, PostgreSQL, Kubernetes"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718",
+      "postedAt": "2027-01-01T00:31:54Z"
+    },
+    {
+      "id": "arbeitnow:remote-senior-gca-infrastructure-engineer-bonn-66362",
+      "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, freelance",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Kubernetes, Python, Terraform"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Kubernetes, Python, Terraform"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Kubernetes, Python, Terraform"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-66362",
+      "postedAt": "2027-01-01T00:31:54Z"
+    },
+    {
+      "id": "arbeitnow:remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, freelance",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Kubernetes, Go, Python"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Kubernetes, Go, Python"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Kubernetes, Go, Python"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
+      "postedAt": "2027-01-01T00:31:54Z"
+    },
+    {
+      "id": "keejob:251597",
+      "title": "Ingénieur Cybersécurité - Soliman",
+      "company": "DELICE DANONE STIAL",
+      "location": "Soliman, Tunisia",
+      "region": "tunisia",
+      "workMode": "onsite",
+      "contract": "CDI",
+      "level": "mid",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "briefcase",
+            "text": "2+ years of experience"
+          },
+          {
+            "icon": "location",
+            "text": "On-site job"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "briefcase",
+            "text": "2 ans d’expérience ou plus"
+          },
+          {
+            "icon": "location",
+            "text": "Poste sur site"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 2+"
+          },
+          {
+            "icon": "location",
+            "text": "العمل في المقر"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Consultant Spécialisé En Sécurité Des Réseaux Et Systèmes",
+        "Ingénieur En Informatique Industrielle",
+        "Ingénieur Informatique"
+      ],
+      "source": "keejob",
+      "sourceName": "Keejob",
+      "url": "https://www.keejob.com/offres-emploi/251597/ing%C3%A9nieur-cybers%C3%A9curit%C3%A9-soliman/",
+      "postedAt": "2026-12-31T23:00:00Z"
+    },
+    {
+      "id": "keejob:251588",
+      "title": "Administrateur Infrastructure & Cloud",
+      "company": "TUNTEX",
+      "location": "Ariana, Tunisia",
+      "region": "tunisia",
+      "workMode": "onsite",
+      "contract": "CDI",
+      "level": "mid",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Azure"
+          },
+          {
+            "icon": "briefcase",
+            "text": "2+ years of experience"
+          },
+          {
+            "icon": "location",
+            "text": "On-site job"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Azure"
+          },
+          {
+            "icon": "briefcase",
+            "text": "2 ans d’expérience ou plus"
+          },
+          {
+            "icon": "location",
+            "text": "Poste sur site"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Azure"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 2+"
+          },
+          {
+            "icon": "location",
+            "text": "العمل في المقر"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Architecte De Réseaux",
+        "Chef De Projet Informatique",
+        "Ingénieur Informatique"
+      ],
+      "source": "keejob",
+      "sourceName": "Keejob",
+      "url": "https://www.keejob.com/offres-emploi/251588/administrateur-infrastructure-cloud/",
+      "postedAt": "2026-12-31T23:00:00Z"
+    },
+    {
+      "id": "keejob:251229",
+      "title": "Designer UX (H/F)",
+      "company": "ECG ASSURANCES",
+      "location": "Tunis, Tunisia",
+      "region": "tunisia",
+      "workMode": "onsite",
+      "contract": "CDI",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Figma"
+          },
+          {
+            "icon": "briefcase",
+            "text": "5+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: French"
+          },
+          {
+            "icon": "location",
+            "text": "On-site job"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Figma"
+          },
+          {
+            "icon": "briefcase",
+            "text": "5 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : français"
+          },
+          {
+            "icon": "location",
+            "text": "Poste sur site"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Figma"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 5+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الفرنسية"
+          },
+          {
+            "icon": "location",
+            "text": "العمل في المقر"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Designer produit",
+        "Infographiste",
+        "Webmaster"
+      ],
+      "source": "keejob",
+      "sourceName": "Keejob",
+      "url": "https://www.keejob.com/offres-emploi/251229/designer-ux-hf/",
+      "postedAt": "2026-12-31T23:00:00Z"
+    },
+    {
+      "id": "keejob:251228",
+      "title": "Designer UI (H/F)",
+      "company": "ECG ASSURANCES",
+      "location": "Tunis, Tunisia",
+      "region": "tunisia",
+      "workMode": "onsite",
+      "contract": "CDI",
+      "level": "senior",
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Figma"
+          },
+          {
+            "icon": "briefcase",
+            "text": "5+ years of experience"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: French"
+          },
+          {
+            "icon": "location",
+            "text": "On-site job"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Figma"
+          },
+          {
+            "icon": "briefcase",
+            "text": "5 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : français"
+          },
+          {
+            "icon": "location",
+            "text": "Poste sur site"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Figma"
+          },
+          {
+            "icon": "briefcase",
+            "text": "سنوات الخبرة: 5+"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الفرنسية"
+          },
+          {
+            "icon": "location",
+            "text": "العمل في المقر"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Directeur Artistique",
+        "Infographiste"
+      ],
+      "source": "keejob",
+      "sourceName": "Keejob",
+      "url": "https://www.keejob.com/offres-emploi/251228/designer-ui-hf/",
+      "postedAt": "2026-12-31T23:00:00Z"
+    },
+    {
+      "id": "arbeitnow:remote-quality-engineer-software-testing-abnahme-koln-152464",
+      "title": "Quality Engineer – Software Testing & Abnahme (w/m/d)",
+      "company": "Timetoact Group",
+      "location": "Remote (Köln)",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, Permanent, Full time",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: SQL"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : SQL"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: SQL"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Professional",
+        "Engineering",
+        "Remote",
+        "Kontakt Thomas",
+        "intern"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/timetoact-group/remote-quality-engineer-software-testing-abnahme-koln-152464",
+      "postedAt": "2026-12-31T21:32:35Z"
+    },
+    {
+      "id": "arbeitnow:remote-software-test-engineer-bern-281286",
+      "title": "Software Test Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Remote",
+      "region": "remote",
+      "workMode": "remote",
+      "contract": "Experienced, fulltime permanent",
+      "level": null,
+      "salary": null,
+      "summary": {
+        "en": [
+          {
+            "icon": "code",
+            "text": "Stack: Azure"
+          },
+          {
+            "icon": "translate",
+            "text": "Languages: German"
+          },
+          {
+            "icon": "location",
+            "text": "Fully remote"
+          }
+        ],
+        "fr": [
+          {
+            "icon": "code",
+            "text": "Stack : Azure"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : allemand"
+          },
+          {
+            "icon": "location",
+            "text": "100 % télétravail"
+          }
+        ],
+        "ar": [
+          {
+            "icon": "code",
+            "text": "التقنيات: Azure"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الألمانية"
+          },
+          {
+            "icon": "location",
+            "text": "عن بعد بالكامل"
+          }
+        ]
+      },
+      "summaryBy": "rules",
+      "tags": [
+        "Software Engineering",
+        "Remote"
+      ],
+      "source": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-281286",
+      "postedAt": "2026-12-31T18:31:33Z"
+    },
     {
       "id": "arbeitnow:remote-senior-site-reliability-engineer-sre-berlin-368399",
       "title": "Senior Site Reliability Engineer (SRE) m/f/x",
@@ -28,8 +924,8 @@
             "text": "7+ years of experience"
           },
           {
-            "icon": "location",
-            "text": "Fully remote"
+            "icon": "translate",
+            "text": "Languages: English"
           }
         ],
         "fr": [
@@ -46,8 +942,8 @@
             "text": "7 ans d’expérience ou plus"
           },
           {
-            "icon": "location",
-            "text": "100 % télétravail"
+            "icon": "translate",
+            "text": "Langues : anglais"
           }
         ],
         "ar": [
@@ -64,8 +960,8 @@
             "text": "سنوات الخبرة: 7+"
           },
           {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
           }
         ]
       },
@@ -285,7 +1181,7 @@
         "en": [
           {
             "icon": "translate",
-            "text": "Languages: English, German"
+            "text": "Languages: German"
           },
           {
             "icon": "location",
@@ -295,7 +1191,7 @@
         "fr": [
           {
             "icon": "translate",
-            "text": "Langues : anglais, allemand"
+            "text": "Langues : allemand"
           },
           {
             "icon": "location",
@@ -305,7 +1201,7 @@
         "ar": [
           {
             "icon": "translate",
-            "text": "اللغات: الإنجليزية، الألمانية"
+            "text": "اللغات: الألمانية"
           },
           {
             "icon": "location",
@@ -340,6 +1236,10 @@
             "text": "Stack: Java"
           },
           {
+            "icon": "translate",
+            "text": "Languages: English"
+          },
+          {
             "icon": "location",
             "text": "Fully remote"
           }
@@ -350,6 +1250,10 @@
             "text": "Stack : Java"
           },
           {
+            "icon": "translate",
+            "text": "Langues : anglais"
+          },
+          {
             "icon": "location",
             "text": "100 % télétravail"
           }
@@ -358,6 +1262,10 @@
           {
             "icon": "code",
             "text": "التقنيات: Java"
+          },
+          {
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية"
           },
           {
             "icon": "location",
@@ -397,7 +1305,7 @@
           },
           {
             "icon": "translate",
-            "text": "Languages: German"
+            "text": "Languages: English, German"
           },
           {
             "icon": "location",
@@ -415,7 +1323,7 @@
           },
           {
             "icon": "translate",
-            "text": "Langues : allemand"
+            "text": "Langues : anglais, allemand"
           },
           {
             "icon": "location",
@@ -433,7 +1341,7 @@
           },
           {
             "icon": "translate",
-            "text": "اللغات: الألمانية"
+            "text": "اللغات: الإنجليزية، الألمانية"
           },
           {
             "icon": "location",
@@ -452,10 +1360,10 @@
       "postedAt": "2026-12-31T00:31:33Z"
     },
     {
-      "id": "keejob:251597",
-      "title": "Ingénieur Cybersécurité - Soliman",
-      "company": "DELICE DANONE STIAL",
-      "location": "Soliman, Tunisia",
+      "id": "keejob:251642",
+      "title": "INGÉNIEUR AVANT-VENTE CYBER & IA",
+      "company": "KEYSTONE",
+      "location": "Tunis, Tunisia",
       "region": "tunisia",
       "workMode": "onsite",
       "contract": "CDI",
@@ -468,6 +1376,10 @@
             "text": "2+ years of experience"
           },
           {
+            "icon": "translate",
+            "text": "Languages: English, French"
+          },
+          {
             "icon": "location",
             "text": "On-site job"
           }
@@ -476,6 +1388,10 @@
           {
             "icon": "briefcase",
             "text": "2 ans d’expérience ou plus"
+          },
+          {
+            "icon": "translate",
+            "text": "Langues : anglais, français"
           },
           {
             "icon": "location",
@@ -488,69 +1404,8 @@
             "text": "سنوات الخبرة: 2+"
           },
           {
-            "icon": "location",
-            "text": "العمل في المقر"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Consultant Spécialisé En Sécurité Des Réseaux Et Systèmes",
-        "Ingénieur En Informatique Industrielle",
-        "Ingénieur Informatique"
-      ],
-      "source": "keejob",
-      "sourceName": "Keejob",
-      "url": "https://www.keejob.com/offres-emploi/251597/ing%C3%A9nieur-cybers%C3%A9curit%C3%A9-soliman/",
-      "postedAt": "2026-12-30T23:00:00Z"
-    },
-    {
-      "id": "keejob:251588",
-      "title": "Administrateur Infrastructure & Cloud",
-      "company": "TUNTEX",
-      "location": "Ariana, Tunisia",
-      "region": "tunisia",
-      "workMode": "onsite",
-      "contract": "CDI",
-      "level": "mid",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Azure"
-          },
-          {
-            "icon": "briefcase",
-            "text": "2+ years of experience"
-          },
-          {
-            "icon": "location",
-            "text": "On-site job"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Azure"
-          },
-          {
-            "icon": "briefcase",
-            "text": "2 ans d’expérience ou plus"
-          },
-          {
-            "icon": "location",
-            "text": "Poste sur site"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Azure"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 2+"
+            "icon": "translate",
+            "text": "اللغات: الإنجليزية، الفرنسية"
           },
           {
             "icon": "location",
@@ -560,166 +1415,12 @@
       },
       "summaryBy": "rules",
       "tags": [
-        "Architecte De Réseaux",
-        "Chef De Projet Informatique",
-        "Ingénieur Informatique"
+        "Ingénieur Informatique",
+        "Technico-Commercial"
       ],
       "source": "keejob",
       "sourceName": "Keejob",
-      "url": "https://www.keejob.com/offres-emploi/251588/administrateur-infrastructure-cloud/",
-      "postedAt": "2026-12-30T23:00:00Z"
-    },
-    {
-      "id": "keejob:251229",
-      "title": "Designer UX (H/F)",
-      "company": "ECG ASSURANCES",
-      "location": "Tunis, Tunisia",
-      "region": "tunisia",
-      "workMode": "onsite",
-      "contract": "CDI",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Figma"
-          },
-          {
-            "icon": "briefcase",
-            "text": "5+ years of experience"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: French"
-          },
-          {
-            "icon": "location",
-            "text": "On-site job"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Figma"
-          },
-          {
-            "icon": "briefcase",
-            "text": "5 ans d’expérience ou plus"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : français"
-          },
-          {
-            "icon": "location",
-            "text": "Poste sur site"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Figma"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 5+"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الفرنسية"
-          },
-          {
-            "icon": "location",
-            "text": "العمل في المقر"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Designer produit",
-        "Infographiste",
-        "Webmaster"
-      ],
-      "source": "keejob",
-      "sourceName": "Keejob",
-      "url": "https://www.keejob.com/offres-emploi/251229/designer-ux-hf/",
-      "postedAt": "2026-12-30T23:00:00Z"
-    },
-    {
-      "id": "keejob:251228",
-      "title": "Designer UI (H/F)",
-      "company": "ECG ASSURANCES",
-      "location": "Tunis, Tunisia",
-      "region": "tunisia",
-      "workMode": "onsite",
-      "contract": "CDI",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Figma"
-          },
-          {
-            "icon": "briefcase",
-            "text": "5+ years of experience"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: French"
-          },
-          {
-            "icon": "location",
-            "text": "On-site job"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Figma"
-          },
-          {
-            "icon": "briefcase",
-            "text": "5 ans d’expérience ou plus"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : français"
-          },
-          {
-            "icon": "location",
-            "text": "Poste sur site"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Figma"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 5+"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الفرنسية"
-          },
-          {
-            "icon": "location",
-            "text": "العمل في المقر"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Directeur Artistique",
-        "Infographiste"
-      ],
-      "source": "keejob",
-      "sourceName": "Keejob",
-      "url": "https://www.keejob.com/offres-emploi/251228/designer-ui-hf/",
+      "url": "https://www.keejob.com/offres-emploi/251642/ing%C3%A9nieur-avant-vente-cyber-ia/",
       "postedAt": "2026-12-30T23:00:00Z"
     },
     {
@@ -914,89 +1615,13 @@
       "postedAt": "2026-12-30T15:51:24Z"
     },
     {
-      "id": "arbeitnow:remote-senior-python-backend-engineer-berlin-282242",
-      "title": "Senior Python Backend Engineer (m/f/x)",
-      "company": "Makersite GmbH",
+      "id": "arbeitnow:remote-senior-systemadministrator-microsoft-cloud-citrix-deutschlandweit-222978",
+      "title": "Senior Systemadministrator (m/w/d) – Microsoft Cloud & Citrix",
+      "company": "netzbest GmbH",
       "location": "Remote",
       "region": "remote",
       "workMode": "remote",
-      "contract": "Experienced, fulltime permanent",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Python, SQL"
-          },
-          {
-            "icon": "briefcase",
-            "text": "5+ years of experience"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English, German"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Python, SQL"
-          },
-          {
-            "icon": "briefcase",
-            "text": "5 ans d’expérience ou plus"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais, allemand"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Python, SQL"
-          },
-          {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 5+"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية، الألمانية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Technology",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-282242",
-      "postedAt": "2026-12-30T12:31:34Z"
-    },
-    {
-      "id": "arbeitnow:remote-senior-endpoint-management-engineer-germany-448314",
-      "title": "Senior Endpoint Management Engineer",
-      "company": "Fioneer",
-      "location": "Remote (Germany)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Full time, mid-senior",
+      "contract": "Mid, fulltime permanent",
       "level": "senior",
       "salary": null,
       "summary": {
@@ -1006,12 +1631,8 @@
             "text": "Stack: Azure"
           },
           {
-            "icon": "briefcase",
-            "text": "5+ years of experience"
-          },
-          {
             "icon": "translate",
-            "text": "Languages: English"
+            "text": "Languages: English, German"
           },
           {
             "icon": "location",
@@ -1024,12 +1645,8 @@
             "text": "Stack : Azure"
           },
           {
-            "icon": "briefcase",
-            "text": "5 ans d’expérience ou plus"
-          },
-          {
             "icon": "translate",
-            "text": "Langues : anglais"
+            "text": "Langues : anglais, allemand"
           },
           {
             "icon": "location",
@@ -1042,257 +1659,6 @@
             "text": "التقنيات: Azure"
           },
           {
-            "icon": "briefcase",
-            "text": "سنوات الخبرة: 5+"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Information Technology",
-        "Information Technology and Services",
-        "Corporate Functions",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-senior-endpoint-management-engineer-germany-448314",
-      "postedAt": "2026-12-30T12:20:13Z"
-    },
-    {
-      "id": "arbeitnow:forward-deployed-ai-engineer-berlin-235448",
-      "title": "Forward Deployed AI Engineer (m/w/d)",
-      "company": "ANGEHEUERT GmbH Personalberatung",
-      "location": "Remote (Berlin)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "level": null,
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Docker, Azure, Python"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: Terraform"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: German"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Docker, Azure, Python"
-          },
-          {
-            "icon": "stack",
-            "text": "Aussi : Terraform"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : allemand"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Docker, Azure, Python"
-          },
-          {
-            "icon": "stack",
-            "text": "أيضا: Terraform"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الألمانية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Remote",
-        "System and Network Administration"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/forward-deployed-ai-engineer-berlin-235448",
-      "postedAt": "2026-12-30T10:30:56Z"
-    },
-    {
-      "id": "arbeitnow:remote-ai-solution-architect-nurnberg-mittelfranken-283613",
-      "title": "AI Solution Architect (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Experienced, fulltime permanent",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: Azure, Python, PyTorch"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: TensorFlow, Docker, Kubernetes"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : Azure, Python, PyTorch"
-          },
-          {
-            "icon": "stack",
-            "text": "Aussi : TensorFlow, Docker, Kubernetes"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: Azure, Python, PyTorch"
-          },
-          {
-            "icon": "stack",
-            "text": "أيضا: TensorFlow, Docker, Kubernetes"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Customer Cluster Environment",
-        "Transportation & Energy",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-283613",
-      "postedAt": "2026-12-30T09:51:58Z"
-    },
-    {
-      "id": "arbeitnow:remote-senior-oracle-data-engineer-karlsruhe-192686",
-      "title": "Senior Oracle Data Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Experienced, fulltime permanent",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: SQL"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : SQL"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: SQL"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Customer Cluster Finance",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-192686",
-      "postedAt": "2026-12-30T09:51:58Z"
-    },
-    {
-      "id": "arbeitnow:remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-353765",
-      "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Experienced, fulltime permanent",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "translate",
-            "text": "Languages: English, German"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "translate",
-            "text": "Langues : anglais, allemand"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
             "icon": "translate",
             "text": "اللغات: الإنجليزية، الألمانية"
           },
@@ -1304,13 +1670,13 @@
       },
       "summaryBy": "rules",
       "tags": [
-        "Customer Cluster Healthcare",
+        "IT-Services",
         "Remote"
       ],
       "source": "arbeitnow",
       "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-353765",
-      "postedAt": "2026-12-30T09:51:58Z"
+      "url": "https://www.arbeitnow.com/jobs/companies/netzbest-gmbh/remote-senior-systemadministrator-microsoft-cloud-citrix-deutschlandweit-222978",
+      "postedAt": "2026-12-30T15:51:23Z"
     },
     {
       "id": "keejob:251117",
@@ -1458,209 +1824,6 @@
       "sourceName": "Keejob",
       "url": "https://www.keejob.com/offres-emploi/251096/continuous-improvement-engineer/",
       "postedAt": "2026-12-29T23:00:00Z"
-    },
-    {
-      "id": "arbeitnow:remote-senior-elixir-engineer-netherlands-415664",
-      "title": "Senior Elixir Engineer",
-      "company": "Driftrock",
-      "location": "Remote (Netherlands)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Full time, mid-senior",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: PostgreSQL, Docker, Kubernetes"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: Terraform, GCP"
-          },
-          {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : PostgreSQL, Docker, Kubernetes"
-          },
-          {
-            "icon": "stack",
-            "text": "Aussi : Terraform, GCP"
-          },
-          {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: PostgreSQL, Docker, Kubernetes"
-          },
-          {
-            "icon": "stack",
-            "text": "أيضا: Terraform, GCP"
-          },
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Engineering",
-        "Marketing and Advertising",
-        "Engineering Team",
-        "Remote"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/driftrock/remote-senior-elixir-engineer-netherlands-415664",
-      "postedAt": "2026-12-29T19:20:16Z"
-    },
-    {
-      "id": "arbeitnow:senior-ux-expertin-mit-perspektive-auf-mitunternehmertum-und-ki-transformation-berlin-258509",
-      "title": "Senior UX-Expert:in mit Perspektive auf Mitunternehmertum und KI-Transformation",
-      "company": "metaVentis GmbH",
-      "location": "Remote (Berlin)",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": "Unbefristeter arbeitsvertrag, geschäftsleitung",
-      "level": "senior",
-      "salary": null,
-      "summary": {
-        "en": [
-          {
-            "icon": "translate",
-            "text": "Languages: English"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "translate",
-            "text": "Langues : anglais"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "translate",
-            "text": "اللغات: الإنجليزية"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "Remote",
-        "Media",
-        "Screen and Web Design"
-      ],
-      "source": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/metaventis-gmbh/senior-ux-expertin-mit-perspektive-auf-mitunternehmertum-und-ki-transformation-berlin-258509",
-      "postedAt": "2026-12-29T16:30:48Z"
-    },
-    {
-      "id": "remoteok:1139578",
-      "title": "Founding Software Engineer",
-      "company": "Neuroscale AI",
-      "location": "Remote",
-      "region": "remote",
-      "workMode": "remote",
-      "contract": null,
-      "level": null,
-      "salary": {
-        "min": 150000,
-        "max": 200000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "summary": {
-        "en": [
-          {
-            "icon": "code",
-            "text": "Stack: TypeScript, Next.js, React"
-          },
-          {
-            "icon": "stack",
-            "text": "Also: PostgreSQL, JavaScript"
-          },
-          {
-            "icon": "location",
-            "text": "Fully remote"
-          }
-        ],
-        "fr": [
-          {
-            "icon": "code",
-            "text": "Stack : TypeScript, Next.js, React"
-          },
-          {
-            "icon": "stack",
-            "text": "Aussi : PostgreSQL, JavaScript"
-          },
-          {
-            "icon": "location",
-            "text": "100 % télétravail"
-          }
-        ],
-        "ar": [
-          {
-            "icon": "code",
-            "text": "التقنيات: TypeScript, Next.js, React"
-          },
-          {
-            "icon": "stack",
-            "text": "أيضا: PostgreSQL, JavaScript"
-          },
-          {
-            "icon": "location",
-            "text": "عن بعد بالكامل"
-          }
-        ]
-      },
-      "summaryBy": "rules",
-      "tags": [
-        "dev",
-        "design",
-        "saas",
-        "react",
-        "redis"
-      ],
-      "source": "remoteok",
-      "sourceName": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
-      "postedAt": "2026-12-29T16:01:06Z"
     },
     {
       "id": "keejob:251031",
